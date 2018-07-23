@@ -29,3 +29,5 @@ You can use [Call of Duty: Modern Warfare 3 - Dedicated Server](https://steamdb.
   **Format:** mapname,dsrname,priority
 
   **Example:** mp_dome,ffa_default,1
+
+*
