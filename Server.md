@@ -61,3 +61,20 @@ echo [%mytime%] Server Stoped, restarting!
 goto top
 ```
 You can use this script to run server with Parameters (Listed Below).
+
+## Parameters 
+There are several parameters that you can use with Server. The Parameters are as listed below:
+
+| Parameters | Description | Default |
+| --- | --- | --- |
+| +set sv_config | Name of config that will be used. | server.cfg |
+| +set net_queryPort | Server Query Port | 27015 |
+| +set net_authPort | Server Authentication Port(used for b3 as well.) | 8766 |
+| +set net_masterServerPort | Server Master Server Port | 27017 |
+| +set net_port | Server game port | 27016 |
+| +set dedicated | Determine server visibility (1 = LAN, 2 = Internet (default) ) | 1 |
+| -enable_b3 | Enables b3 | disabled |
+| -secure_b3 | Added Security for b3 | disabled |
+| -enable_rcon | Enable Server Rcon (Required for b3) | disabled |
+| -no_integrity | Skip SHA256 Map Checks | disabled |
+| -enable_slow_motion | Slow Motion KillCam  | disabled |
