@@ -13,8 +13,8 @@ TeknoMW3 Introduce alot of features to users and allow high modification.
  * Easy to setup
 
 ## Guide to Install TeknoMW3 (Client and Server)
-You can check out the Guide to install TeknoMW3 Client [Here]().
+You can check out the Guide to install TeknoMW3 Client [Here](https://github.com/Musta1337/TeknoMW3/wiki/Client#installation).
 
-You can check out the Guide to install TeknoMW3 Server [Here]().
+You can check out the Guide to install TeknoMW3 Server [Here](https://github.com/Musta1337/TeknoMW3/wiki/Server#setup-for-server).
 
 
