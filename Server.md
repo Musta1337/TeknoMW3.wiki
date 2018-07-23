@@ -19,10 +19,10 @@ You can use [Call of Duty: Modern Warfare 3 - Dedicated Server](https://steamdb.
 * Go to Admin folder, open `server.cfg` and edit the file accordingly.
   * You can add some dvar in server.cfg that TeknoMW3 Support.
   ```
-          seta sv_clanWebsite "https://www.yourclanwebsite.com"
-          seta sv_Discord "https://discord.gg/k5ghe7q"
-          seta sv_serverFullMsg "Some message when the server is full.\nPlease join our server."
-          seta sv_maxping "999"
+seta sv_clanWebsite "https://www.yourclanwebsite.com"
+seta sv_Discord "https://discord.gg/k5ghe7q"
+seta sv_serverFullMsg "Some message when the server is full.\nPlease join our server."
+seta sv_maxping "999"
   ```
 * Edit `default.dspl`
   **Format:** <mapname>,<dsrname>,priority
