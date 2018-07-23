@@ -26,6 +26,6 @@ You can use [Call of Duty: Modern Warfare 3 - Dedicated Server](https://steamdb.
   ```
 * Edit `default.dspl`
 
-  **Format:** [mapname],[dsrname],priority
+  **Format:** mapname,dsrname,priority
 
   **Example:** mp_dome,ffa_default,1
