@@ -41,6 +41,7 @@ You can use [Call of Duty: Modern Warfare 3 - Dedicated Server](https://steamdb.
   * Administration Tool
   * GSEFunctions
   * Server Modification
+
   For using InfinityScript, you can make an InfinityScript and run it by putting the script file in Scripts folder and and renaming it with suffix `.auto.dll` to start it with server.
 
 ## Startup Script
