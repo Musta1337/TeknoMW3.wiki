@@ -30,4 +30,15 @@ You can use [Call of Duty: Modern Warfare 3 - Dedicated Server](https://steamdb.
 
   **Example:** mp_dome,ffa_default,1
 
-*
+* Startup Script/Bat file (More Information below)
+  Running `TeknoMW3_ServerLauncher.exe` with a script and parameters.
+
+* Starting up server!
+  You can now run your server with `TeknoMW3_ServerLauncher.exe` and once the process it running, write `start_map_rotate`
+
+* Using Infintity Script(Optional)
+  You can use InfinityScript for several reasons listed below
+  * Administration Tool
+  * GSEFunctions
+  * Server Modification
+  For using InfinityScript, you can make an InfinityScript and run it by putting the script file in Scripts folder and and renaming it with suffix `.auto.dll` to start it with server.
