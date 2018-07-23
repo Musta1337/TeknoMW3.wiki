@@ -5,4 +5,4 @@
   * [Installation](https://github.com/Musta1337/TeknoMW3/wiki/Client#installation)
     * [Installation Note](https://github.com/Musta1337/TeknoMW3/wiki/Client#note)
     * [Installation Process](https://github.com/Musta1337/TeknoMW3/wiki/Client#installation-process)
-  * [Color Codes](https://github.com/Musta1337/TeknoMW3/wik
+  * [Color Codes](https://github.com/Musta1337/TeknoMW3/wiki/Client#color-codes)
