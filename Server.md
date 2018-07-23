@@ -1,0 +1,29 @@
+## Setup for Server
+
+You can setup TeknoMW3 Dedicated server very easily. There are several Requirements that you should keep in mind and those are listed below:
+
+* Connection to Internet
+* A Copy of [Call of Duty: Modern Warfare 3](https://store.steampowered.com/app/115300/Call_of_Duty_Modern_Warfare_3/) with 1.4.382 game version.
+
+### Note
+You can use [Call of Duty: Modern Warfare 3 - Dedicated Server](https://steamdb.info/app/42750/) files. You can find Call of Duty: Modern Warfare 3 - Dedicated Server in Steam Tools Library. Tekno will not provide game files for 1.4.382 version of game. So you have to find your own files.
+
+### Installation Process
+* Make a copy of Game folder.
+* Install 1.4.382 version patch.
+* Download a copy of TeknoMW3 Client [Here](https://teknogods.com/wp-content/TeknoMW3_2.8.0.4.7z).
+* Download Launcher Hotfix [Here](https://teknogods.com/wp-content/TeknoMW3_Client_Launcher_for_2.8.0.4b.7z).
+* Put TeknoMW3 Files in copied game folder. 
+
+###  Server Configuration
+* Go to Admin folder, open `server.cfg` and edit the file accordingly.
+  * You can add some dvar in server.cfg that TeknoMW3 Support.
+  ```
+          seta sv_clanWebsite "https://www.yourclanwebsite.com"
+          seta sv_Discord "https://discord.gg/k5ghe7q"
+          seta sv_serverFullMsg "Some message when the server is full.\nPlease join our server."
+          seta sv_maxping "999"
+  ```
+* Edit `default.dspl`
+  **Format:** <mapname>,<dsrname>,priority
+  **Example:** mp_dome,ffa_default,1
