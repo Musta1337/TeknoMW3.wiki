@@ -9,9 +9,9 @@
 
 **1. Downloading and Installing Software:**
 
-* Download and Install Xampp Server(For Mysql database). here
-* Download Python Version of b3 (Github) and put it in a directory. here
-* Download and Install Python2.7. here
+* Download and Install Xampp Server(For Mysql database). [Here](https://www.apachefriends.org/index.html)
+* Download Python Version of b3 (Github) and put it in a directory. [Here](https://github.com/BigBrotherBot/big-brother-bot)
+* Download and Install Python2.7. [Here](https://www.python.org/downloads/)
 
 **2. Configuration for b3:**
 
@@ -52,18 +52,18 @@ Once this is all setup and running, Go to your game server for which you have ju
 
 **1. Downloading and Installing required softwares:**
 
-**Run the Following Command as a sudo user to install the required software.**
+**Run the Following Command as a `sudo` user to install the required software.**
 
-* sudo apt-get install php5
+* **sudo apt-get install php5**
   why php5 you might ask, because it is fully functional as newer versions of php and if you install XLRstats Web, You would require this version of php. You might have to install php5 dependencies to install php5.
-* sudo apt-get install apache2
-* sudo apt-get install mysql-server mysql-client
-* sudo apt-get install phpmyadmin
+* **sudo apt-get install apache2**
+* **sudo apt-get install mysql-server mysql-client**
+* **sudo apt-get install phpmyadmin**
   You will be asked to configure phpmyadmin for a webserver. Select apache2 with pressing TAB and Proceed with installation.
-* sudo apt-get install python
-* sudo apt-get install python-mysqld
-* sudo apt-get install python-dateutil
-* sudo pip install PyMySQL
+* **sudo apt-get install python**
+* **sudo apt-get install python-mysqld**
+* **sudo apt-get install python-dateutil**
+* **sudo pip install PyMySQL**
 
 
 **Downloading Other Essential Things.**
