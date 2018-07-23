@@ -25,6 +25,7 @@ You can use [Call of Duty: Modern Warfare 3 - Dedicated Server](https://steamdb.
   seta sv_maxping "999"
   ```
 * Edit `default.dspl`
-  **Format:** <mapname>,<dsrname>,priority
+
+  **Format:** [mapname],[dsrname],priority
 
   **Example:** mp_dome,ffa_default,1
