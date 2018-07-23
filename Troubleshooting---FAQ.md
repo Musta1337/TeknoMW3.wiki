@@ -2,7 +2,7 @@
 
 Here are several Issues that users can face while using TeknoMW3 and below is listed solution for said issue.
 
-## TeknoMW3_Client_Launcher.exe Stopped working after pressing play
+## TeknoMW3_Client_Launcher.exe Stopped working after pressing play.
 __Solutions:__
   * __Solution 1:__ 
 
@@ -14,3 +14,9 @@ __Solutions:__
 
   Use this solution if the listed above solutions does not work. 
   Rename `TeknoMW3C.dll` to `steam_api.dll` and make changes in `Teknogods.ini` as you like and run game from `iw5mp.exe` instead of Tekno Launcher.
+
+## Player disconnect when another player joins.
+__Solutions:__
+  * __Solution:__ 
+
+  Go to game directory and make look for file named `teknogods.ini`. Once the file is opened, Change your ID. This will prevent you from disconnecting when a new player joins the server.
