@@ -42,3 +42,18 @@ You can use [Call of Duty: Modern Warfare 3 - Dedicated Server](https://steamdb.
   * GSEFunctions
   * Server Modification
   For using InfinityScript, you can make an InfinityScript and run it by putting the script file in Scripts folder and and renaming it with suffix `.auto.dll` to start it with server.
+
+## Startup Script
+You can use a startup script / .bat file to start your server. Example startup file start.bat is as listed below:
+```
+@echo off
+title Server Startup Script
+color 0a 
+:top
+For /f "tokens=1-2 delims=/:" %%a in ("%TIME%") do (set mytime=%%a%%b)
+echo [%mytime%] Server has been started!
+start /wait TeknoMW3_Server_Launcher.exe +set sv_config "server.cfg" +set net_queryPort "27232" +set net_port "27234" +set net_masterServerPort "27236" +set net_authPort "27038" -no_integrity +start_map_rotate -enable_b3 -secure_b3 -enable_rcon
+echo [%mytime%] Server Stoped, restarting!
+goto top
+```
+You can use this script to run server with Parameters (Listed Below).
