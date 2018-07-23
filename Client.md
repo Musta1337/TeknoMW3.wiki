@@ -22,15 +22,26 @@ You can use [Call of Duty: Modern Warfare 3 - Dedicated Server](https://steamdb.
 Here are several Color Code that will help you in game and in configuring Server.
 
 ^1 - Red
+
 ^2 - Green
+
 ^3 - Yellow
+
 ^4 - Blue
+
 ^5 - Sky Blue
+
 ^6 - Pink
+
 ^7 - White(default)
+
 ^8 - Default Map Color
+
 ^9 - Map Dependent Color
+
 ^0 - Black
+
 ^; - Yale Blue
+
 ^: - Orange
 
