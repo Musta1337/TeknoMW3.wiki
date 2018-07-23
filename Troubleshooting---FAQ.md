@@ -2,7 +2,7 @@
 
 Here are several Issues that users can face while using TeknoMW3 and below is listed solution for said issue.
 
-### TeknoMW3_Client_Launcher.exe Stopped working after pressing play!
+## TeknoMW3_Client_Launcher.exe Stopped working after pressing play!
 
     __Solutions:__
 
