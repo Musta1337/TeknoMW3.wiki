@@ -70,9 +70,10 @@ Once this is all setup and running, Go to your game server for which you have ju
 
 Downloading b3 from Github:
 Make a directory for b3 and go to that directory with cd command. Once you are on the directory. run `git clone https://github.com/BigBrotherBot/big-brother-bot.git`. This will download b3 from Github.
-2. Configuration for b3:
 
-Making a database for b3:
+**2. Configuration for b3:**
+
+* **Making a database for b3:**
 Once Apache2 Server is running, Open your web browser on the local machine. Go to address `<ubuntu machine ip>/phpmyadmin` and It should login to phpmyadmin by credentials that you have setup while installing phpmyadmin, Create a database named `b3_db`. After creating the database, Import the sql tables from your b3 directory that you have installed earlier, the location for this file is default as `big-brother-bot/b3/sql/mysql/b3.sql`. Once you have imported it, Create a user for b3_db with all permissions and remember the credentials. You can make the database accessible for localhost only or AnyHost Depending on your needs.
 
 * **Making b3 configuration file:**
