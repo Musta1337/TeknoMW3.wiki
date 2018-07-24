@@ -30,3 +30,18 @@ __Solutions:__
    
   Close your Launcher and game, go to game folder, open `teknogods.ini` and Setup your FPS and FOV. Once configured, Save and close the file and make the file read only from properties and run game normally.
 
+## Server list does not appear.
+__Solutions:__
+  * __Solution 1:__
+
+  Run you game, if server list does not appear in menu, Go to Options => Dedicated Servers => Enable Server Browser and now you will be able to access Serverlist.
+
+## No Servers in serverlist
+__Solutions:__
+  * __Solution 1:__
+
+  Once you are in server list, make sure you are in Internet Tab and once you open Internet Tab, if no Servers appear, Make sure your Filters are reset and Default which would make server appear in some cases.
+
+  *__Solution 2:__
+  
+  Flush your DNS, you can get more information how you can flush your dns from google. Once your DNS is flushed, You will get masterserver ip once again and you can see servers again.
