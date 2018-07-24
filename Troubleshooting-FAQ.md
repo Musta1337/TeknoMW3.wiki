@@ -42,6 +42,6 @@ __Solutions:__
 
   Once you are in server list, make sure you are in Internet Tab and once you open Internet Tab, if no Servers appear, Make sure your Filters are reset and Default which would make server appear in some cases.
 
-  *__Solution 2:__
+  * __Solution 2:__
   
   Flush your DNS, you can get more information how you can flush your dns from google. Once your DNS is flushed, You will get masterserver ip once again and you can see servers again.
