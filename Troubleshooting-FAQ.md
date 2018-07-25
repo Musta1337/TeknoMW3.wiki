@@ -45,3 +45,12 @@ __Solutions:__
   * __Solution 2:__
   
   Flush your DNS, you can get more information how you can flush your dns from google. Once your DNS is flushed, You will get masterserver ip once again and you can see servers again.
+
+## Unable to edit Custom Classes
+__Solutions:__
+  * __Solution 1:__
+
+  Please make sure you have downloaded the right version of the game, which should be 1.4.382 and make sure the 1.4.382 patch is the right patch that you have been using.
+
+  * __Solution 2:__
+  If you are still getting issue with other patch, Download the following file and put in /zone/english folder. [Here](https://mega.nz/#!a8tnkTbS!juEEC9YGrt-y1kWG00xCnmpUSsb4E2Fv431TBttD0nk)
