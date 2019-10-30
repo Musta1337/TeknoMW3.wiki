@@ -1,0 +1,1 @@
+<p align="center"><b>NOTICE</b><br>The information presented here may not be 100% accurate.<br>If you think it needs any change, you can request it.</p>
