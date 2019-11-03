@@ -2,7 +2,7 @@
 - Never, TeknoMW3 has been canceled (hey...for now). :P
 
 ## Where can I download the latest version of TeknoMW3?
-- You can use the [New TeknoMW3 Client Launcher](../../blob/master/TeknoMW3/TeknoMW3%20-%20Client%20Launcher.7z) to always get the latest version.
+- You can use the [New TeknoMW3 Client Launcher](../blob/master/TeknoMW3/TeknoMW3%20-%20Client%20Launcher.7z) to always get the latest version.
   - But here's the latest version: [TeknoMW3 (v2.8.0.5b)](https://mega.nz/#!Up1DTKqa!O_0IB8F6-hJSFjG8aClw_5rduwkvm4d33ydtXNkCmdg)
 
 ## Where can I download Patch 1.4.382?
@@ -73,7 +73,7 @@
     - And yes, you will have to search for this file in Google (or another search engine).
 
 ## How can I unlock all?
-- You must use the [New TeknoMW3 Client Launcher](../../blob/master/TeknoMW3/TeknoMW3%20-%20Client%20Launcher.7z), which incorporates the Unlock All option. Then put it where you have the game (replacing the old TeknoMW3_Client_Launcher.exe), and run it.
+- You must use the [New TeknoMW3 Client Launcher](../blob/master/TeknoMW3/TeknoMW3%20-%20Client%20Launcher.7z), which incorporates the Unlock All option. Then put it where you have the game (replacing the old TeknoMW3_Client_Launcher.exe), and run it.
 1. Select **Settings**, edit **Unlock all - Level** and **Unlock All - Prestige**, and finally click **Save** to save the Level and Prestige you want to have in the game; now click **Play**.
 2. When you are in the game, you must click **PLAY** and wait for him to finish "connecting to online services".
 3. Minimize the game, and in the Launcher (which's still open) you must click **Unlock All**.
