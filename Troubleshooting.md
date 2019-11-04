@@ -79,7 +79,7 @@
 
 ## I can't play Singleplayer (SP) / Special Operations (SO)
 - TeknoMW3 hasn't support for both of them...at least, for now. :P
-  - You can use [TeknoMW3 2.92](#) in the meantime.
+  - You can use [TeknoMW3 2.92](../wiki/TeknoMW3-2.92) in the meantime.
 
 ## I get an error saying "Your data is corrupt or not downloaded correctly"
 - This's due to corrupted files that store your statistics and other data from your profile. Unfortunately you will have to delete them and start from scratch.
