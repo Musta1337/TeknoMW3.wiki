@@ -66,10 +66,10 @@
 
 # My guns are grey / black. What can I do?
 - Your **localized_ui_mp.ff** file (found in `\zone\spanish` (or whatever language you have the game in)) isn't version 1.4.382, so you'll need to get it in version 1.4.382 (and in your language) to fix the problem.
-  - You can find this file for the game in **English**: [\zone\english\localized_ui_mp.ff](#)
-  - You can find this file for the game in **German**: [\zone\german\localized_ui_mp.ff](#)
-  - You can find this file for the game in **Italian**: [\zone\italian\localized_ui_mp.ff](#)
-  - For the **other languages**, you can try this: [How can I play TeknoMW3 in any language?](#)
+  - You can find this file for the game in **English**: [\zone\english\localized_ui_mp.ff](../wiki/Update-1.4.382)
+  - You can find this file for the game in **German**: [\zone\german\localized_ui_mp.ff](#../wiki/Update-1.4.382
+  - You can find this file for the game in **Italian**: [\zone\italian\localized_ui_mp.ff](../wiki/Update-1.4.382)
+  - For the **other languages**, you can try this: [How can I play TeknoMW3 in any language?](../wiki/Update-1.4.382#how-can-i-play-teknomw3-in-any-language)
     - And yes, you will have to search for this file in Google (or another search engine).
 
 ## How can I unlock all?
