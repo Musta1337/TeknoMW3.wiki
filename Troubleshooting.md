@@ -18,14 +18,14 @@
   - Open your **teknogods.ini** and edit the value for `FOV=XXX` and `Maxfps=XXX`, then save and close the file.
 
 ## When I start the game, I get an error saying that some .DLL file is missing on my computer / Couldn't load localization.txt / Couldn't load image xxx
-- You must repair your game with Steam (read [this](../wiki/Frequently-Asked-Questions#how-can-i-repairverify-my-game-files-with-steam) if you don't know how to do it), then you must reapply [Patch 1.4.382](#) and TeknoMW3.
+- You must repair your game with Steam (read [this](../wiki/Frequently-Asked-Questions#how-can-i-repairverify-my-game-files-with-steam) if you don't know how to do it), then you must reapply [Patch 1.4.382](../wiki/Update-1.4.382) and TeknoMW3.
 
 ## When I start the game, I get an error message "The application could not start correctly" and/or the Launcher is freezed showing this message "Patching Con_Maxfps"
-- You probably forgot to install [Patch 1.4.382](#), so you will have to do the solution of the previous problem.
+- You probably forgot to install [Patch 1.4.382](../wiki/Update-1.4.382), so you will have to do the solution of the previous problem.
 
 ## When I join a server, I'm instantly kicked by "Invalid connection." / "Try removing your hacks." / "Try using official TeknoMW3 files."
 - Verify your game files with Steam (read [this](../wiki/Frequently-Asked-Questions#how-can-i-repairverify-my-game-files-with-steam) if you don't know how)
-- Reapply [Patch 1.4.382](#) (preferably, try to find a better link)
+- Reapply [Patch 1.4.382](../wiki/Update-1.4.382) (preferably, try to find a better link)
 - Reinstall [TeknoMW3](../wiki/Frequently-Asked-Questions#where-can-i-download-the-latest-version-of-teknomw3) (make sure you're using the official and updated files)
 - Remove your **teknogods.ini** before starting the game
 
@@ -64,10 +64,10 @@
 
 ## I try to create a class, and all weapons are  black / grey
 - Your **localized_ui_mp.ff** file (found in `\zone\spanish` (or whatever language you have the game in)) isn't version 1.4.382, so you'll need to get it in version 1.4.382 (and in your language) to fix the problem.
-  - You can find this file for the game in **English**: [\zone\english\localized_ui_mp.ff](#)
-  - You can find this file for the game in **German**: [\zone\german\localized_ui_mp.ff](#)
-  - You can find this file for the game in **Italian**: [\zone\italian\localized_ui_mp.ff](#)
-  - For the **other languages**, you can try this: [How can I play TeknoMW3 in any language?](#)
+  - You can find this file for the game in **English**: [\zone\english\localized_ui_mp.ff](../wiki/Update-1.4.382)
+  - You can find this file for the game in **German**: [\zone\german\localized_ui_mp.ff](../wiki/Update-1.4.382)
+  - You can find this file for the game in **Italian**: [\zone\italian\localized_ui_mp.ff](../wiki/Update-1.4.382)
+  - For the **other languages**, you can try this: [How can I play TeknoMW3 in any language?](../wiki/Update-1.4.382#how-can-i-play-teknomw3-in-any-language)
     - And yes, you will have to search for this file in Google (or another search engine).
 
 ## Matchmaking doesn't work
@@ -75,7 +75,7 @@
   - TeknoMW3 only uses Dedicated Servers and the Server List. To enable this, you should read this: [How to enable the server list?](https://forum.teknomw3.pw/showthread.php?tid=45) ([Mirror](https://web.archive.org/web/20190103072322/https://forum.teknomw3.pw/showthread.php?tid=45))
 
 ## I'm kicked from the server by "Impure client detected. Invalid IWD files referenced! iw_xx.iwd"
-- This's due to an incorrect version of the file mentioned in the error message; it's in your main folder. Repair your game files with Steam and reinstall TeknoMW3. Make sure that the [Patch 1.4.382](#) you're using doesn't contain that file.
+- This's due to an incorrect version of the file mentioned in the error message; it's in your main folder. Repair your game files with Steam and reinstall TeknoMW3. Make sure that the [Patch 1.4.382](../wiki/Update-1.4.382) you're using doesn't contain that file.
 
 ## I can't play Singleplayer (SP) / Special Operations (SO)
 - TeknoMW3 hasn't support for both of them...at least, for now. :P
@@ -124,7 +124,7 @@ There're many things that can help. Try all fixes before you revert something, s
   - If the problem persists, I recommend you go to the Discord and ask for support (or post a thread in the Forum)...and explain that you have already tried all the steps.
 
 ## When someone dies on my server, it shuts down and all players are kicked with this message: Error getting persistent data. See console.
-- This is because your **patch_mp.ff** (found in `\zone\spanish`; or the language you've the game) isn't [version 1.4.382](#); so you should get that file (or look for a better link).
+- This is because your **patch_mp.ff** (found in `\zone\spanish`; or the language you've the game) isn't [version 1.4.382](../wiki/Update-1.4.382); so you should get that file (or look for a better link).
 
 ## Some players are kicked when someone else joins to the game with this message: Server Disconnected
 - They may have the same ID.
@@ -143,7 +143,7 @@ There're many things that can help. Try all fixes before you revert something, s
 // Server Shutdown
 - Decommission (mp_shipbreaker)
 ```
-- The Server only needs the **iw5mp_server.exe** of [version 1.4.382](#), the rest of the files must be the latest version of the base game.
+- The Server only needs the **iw5mp_server.exe** of [version 1.4.382](../wiki/Update-1.4.382), the rest of the files must be the latest version of the base game.
 
 ## When I start my server, I get it: failed to create ban database 'bans.db'
 - It's an old bug, caused by the current (at its time) version of TeknoMW3.
@@ -160,4 +160,4 @@ There're many things that can help. Try all fixes before you revert something, s
 - You must download and install the [Visual C++ 2013 Redistributable Packages (x86)](https://download.microsoft.com/download/2/E/6/2E61CFA4-993B-4DD4-91DA-3737CD5CD6E3/vcredist_x86.exe)
 
 ## I can't find Patch 1.4.382
-- Read this: [Downloading the 1.4.382 Patch](#)
+- Read this: [Downloading the 1.4.382 Patch](../wiki/Update-1.4.382)
