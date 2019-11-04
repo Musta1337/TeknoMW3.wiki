@@ -18,7 +18,7 @@
 
 ## Will TeknoMW3 support Special Operations, Chaos Mode, etc?
 - No, TeknoMW3 has been cancelled (hey...for now). :P
-  - You can use [TeknoMW3 2.92](#) in the meantime.
+  - You can use [TeknoMW3 2.92](../wiki/TeknoMW3-2.92) in the meantime.
 
 # How do I create my Dedicated Server?
 - [How to install TeknoMW3 Server](../wiki/Server)
