@@ -23,4 +23,4 @@
   - [Client and Server Side](../wiki/Troubleshooting#client-and-server-side)
 - [[B3] Big Brother Bot](../wiki/Big-Brother-Bot-Setup)
 - [Update 1.4.82](../wiki/Update-1.4.382)
-- [TeknoMW3 2.92](../wiki/TekonMW3-2.92)
+- [TeknoMW3 2.92](../wiki/TeknoMW3-2.92)
