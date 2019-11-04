@@ -10,7 +10,7 @@
   - [Installation Process](../wiki/Client#installation-process)
   - [Colors](../wiki/Client#colors)
 - [Server](../wiki/Server)
-  - [Requirements](../wiki/Server#XXX)
+  - [Requirements](../wiki/Server#requirements)
     - [Note](../wiki/Server#note)
   - [Installation Process](../wiki/Server#installation-process)
   - [Launch Parameters](../wiki/Server#launch-parameters)
