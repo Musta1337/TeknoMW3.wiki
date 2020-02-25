@@ -25,7 +25,7 @@ You have to create a b3 configuration file, which you can create from their conf
 
 * **TeknoMW3 Parser:**
 
-You would require TeknoMW3 Parser of b3 to have fully functional b3. The parser can be found [here](added later).
+You would require TeknoMW3 Parser of b3 to have fully functional b3. The parser can be found [here](https://raw.githubusercontent.com/miltann/b3-parser-cod8/master/cod8.py).
 
 **3. Configuring Python2.7 and Installing required tools to run b3:**
 
