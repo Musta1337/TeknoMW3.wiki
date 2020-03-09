@@ -90,7 +90,16 @@
 ## My mouse is laggy and jumps around sometimes
 There're many things that can help. Try all fixes before you revert something, some people change everything and still got the bug, some tried only a few fixes and it worked.
 
-1. Open your **config_mp.cfg** in `\players2` and make sure these values're set: `seta r_autopriority "0"` and `seta cl_mouseAccel "0"`
+1. Open your **\players2\config_mp.cfg** and make sure these values're set:
+```c
+seta r_autopriority "0"
+seta cl_mouseAccel "0"
+seta m_filter "0"
+seta m_forward "0.25"
+seta m_pitch "0.022"
+seta m_side "0.25"
+seta m_yaw "0.022"
+```
 2. Go into your ingame graphic options and use fullscreen (not windowed fullscreen) and disable Sync Every Frame (VSync)
 3. Disable mouse acceleration in windows settings - [Tutorial](https://www.tomshardware.com/news/how-to-disable-mouse-acceleration-windows,36886.html)
 4. Go into the mouse software if you got one (use Google to find out if there is a software for mouse) and change your **Polling Rate** to **125**
