@@ -1,3 +1,10 @@
+<blockquote>
+<p><b>⚠️ Notice</b><br>
+<b>- Client:</b> You only need the <b>iw5mp.exe</b> and <b>localized_ui_mp.ff</b> files from <b>1.4.382</b><br>
+<b>- Server:</b> You only need the <b>iw5mp_server.exe</b> file from <b>1.4.382</b><br>
+&nbsp;&nbsp;<b>*</b> All other files must be from the latest version of the game.<br>
+</blockquote>
+
 ## Downloading the 1.4.382 Patch
 The **latest version** of Call of Duty: Modern Warfare 3 is **1.9.388110**, and that's what you get when you download it from Steam. **Our mod has been developed for an older version (1.4.382)**, and thus after installing the game you will need to downgrade. Unfortunately, the developer doesn't make older versions of the game available, and we can't host the files here because it would constitute copyright infringement. We must therefore resort to Googling.
 
