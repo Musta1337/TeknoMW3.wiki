@@ -22,6 +22,7 @@
 
 # How do I create my Dedicated Server?
 - [How to install TeknoMW3 Server](../wiki/Server)
+  - And for Linux (Ubuntu) read this: [Install TeknoMW3 on the Server (Linux - Ubuntu)](#)
 
 ## Why doesn't my Dedicated Server appear in TeknoMW3?
 - Your ports are closed.
@@ -29,7 +30,6 @@
 - You've got something wrong configured.
 - You've bad base game / TeknoMW3 files.
   - Honestly, there can be several factors. :P
-    - You can make a thread in [Dedicated Server - Support](https://forum.teknomw3.pw/forumdisplay.php?fid=15) or ask for support in [Discord](https://discord.gg/HbG3kQ5) (#support channel).
 
 ## My administrator privileges disappear. Do I have to add someone as admin every day or what?
 - Some scripts identify you by your IP/HWID, which could change after rebooting your Router or PC.
@@ -97,14 +97,32 @@ For now this option is **bugged**, and although everything is unlocked...there'r
 - Unfortunately there is no "Preview" of the **Clan Title** number that we can assign from the Launcher. So my recommendation is to put the game in **Window Mode** (with or without borders) and use the Table below as a reference. :P
 - Remember that the **Clan Title** goes from 0 - 511, if you count from number 1 (like in the table), you'll have to **subtract 1** from the final number to make it the correct one.
   - For example: The **Spanish Flag** is on Page 23 and is **Number 477**, but in the **Clan Title** of the Launcher I must put **476**. :c!
-![Clan-Title-Table.png](https://images2.imgbox.com/53/d7/Kkm7nx6p_o.png)
+
+| Page 1/25 | Page 1/25 | Page 1/25 |
+| :---:     | :---:     | :---:     |
+| 01        | 08        | 15        |
+| 02        | 09        | 16        |
+| 03        | 10        | 17        |
+| 04        | 11        | 18        |
+| 05        | 12        | 19        |
+| 06        | 13        | 20        |
+| 07        | 14        | 21        |
+
   - Ah, yes. You can look at this link as a reference in case you don't want to do "many" calculus: [Playercard/Modern Warfare 3 Titles](http://callofduty.wikia.com/wiki/Playercard/Modern_Warfare_3_Titles)
 
 ## How can I select my Emblem from the Launcher?
 - Unfortunately there is no "Preview" of the **Clan Emblem** number that we can assign from the Launcher. So my recommendation is to put the game in **Window Mode** (with or without borders) and use the Table below as a reference. :P
 - Remember that the **Clan Emblem** goes from **0 - 350**, if you count from number 1 (like in the table), you'll have to **subtract 1** from the final number to make it the correct one.
   - For example: The **CoD 4: MW Logo** is on Page 1 and is **Number 43**, but in the **Clan Emblem** of the Launcher I must put **42**. :c!
-![Clan-Emblem-Table.png](https://images2.imgbox.com/e1/8a/vZF6wbJK_o.png)
+
+| Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 |
+| :---:    | :---:    | :---:    | :---:    | :---:    | :---:    | :---:    | :---:    | :---:    | :---:    |
+| 01       | 06       | 11       | 16       | 21       | 26       | 31       | 36       | 41       | 46       |
+| 02       | 07       | 12       | 17       | 22       | 27       | 32       | 37       | 42       | 47       |
+| 03       | 08       | 13       | 18       | 23       | 28       | 33       | 38       | 43       | 48       |
+| 04       | 09       | 14       | 19       | 24       | 29       | 34       | 39       | 44       | 49       |
+| 05       | 10       | 15       | 20       | 25       | 30       | 35       | 40       | 45       | 50       |
+
   - Ah, yes. You can look at this link as a reference in case you don't want to do "many" calculus: [Playercard/Modern Warfare 3 Emblems](http://callofduty.wikia.com/wiki/Playercard/Modern_Warfare_3_Emblems)
 
 ## What do the options in teknogods.ini mean?
