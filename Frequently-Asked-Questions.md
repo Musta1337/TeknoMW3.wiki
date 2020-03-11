@@ -1,76 +1,48 @@
 ## When will the new version of TeknoMW3 be released?
-- Never, TeknoMW3 has been canceled (hey...for now). :P
+- Never, TeknoMW3 has been canceled.
+  - Hey...for now. :P
 
 ## Where can I download the latest version of TeknoMW3?
 - You can use the [New TeknoMW3 Client Launcher](../blob/master/TeknoMW3/TeknoMW3%20-%20Client%20Launcher.7z) to always get the latest version.
-  - But here's the latest version: [TeknoMW3 (v2.8.0.5b)](https://mega.nz/#!Up1DTKqa!O_0IB8F6-hJSFjG8aClw_5rduwkvm4d33ydtXNkCmdg)
+  - It will download all the TeknoMW3 files (client and server).
+- You can use the [TeknoMW3 (v2.8.0.5b)](https://mega.nz/#!Up1DTKqa!O_0IB8F6-hJSFjG8aClw_5rduwkvm4d33ydtXNkCmdg).
+  - All the TeknoMW3 files, in case the Launcher can't download the files due to server problems.
 
-## Where can I download Patch 1.4.382?
-- Remember that TeknoMW3 doesn't support piracy, this means that we won't be able to give you the base game files, DLCs, Patch 1.4.382, etc.
-  - But you can read this: [Downloading the 1.4.382 Patch](https://forum.teknomw3.pw/showthread.php?tid=37) ([Mirror](https://web.archive.org/web/20190103072314/https://forum.teknomw3.pw/showthread.php?tid=37))
+## Where can I download the Base Game, DLCs, Update 1.4.382 and Update 1.9.446?
+- For the **Base Game**, read this: [Downloading the Base Game](../wiki/Base-Game---DLC#downloading-the-base-game).
+- For the **DLCs**, read this: [Downloading the DLCs](../wiki/Base-Game---DLC#downloading-the-dlcs).
+- For the **Update 1.4.382**, read this: [Downloading the Update 1.4.382](../wiki/Update-1.4.382).
+- For the **Update 1.9.446**: the same as 1.4.382, but searching for 1.9.446.
 
-## Why can't you host or share files from Patch 1.4.382, the base game, etc?
+## Why can't you host or share files from the Base Game, Update 1.4.382, etc?
 - Because it could constitute copyright infringement and allow Activision to persecute us for criminal acts (and most likely shut us down).
   - This's exactly what happened with the FourDeltaOne (4D1) project, which made game files available to everyone.
 
 ## How can I repair/verify my game files with Steam?
-- Read this: [How to verify my game files with Steam?](https://forum.teknomw3.pw/showthread.php?tid=46) ([Mirror](https://web.archive.org/web/20190103072319/https://forum.teknomw3.pw/showthread.php?tid=46))
+- Read this: [How to verify my game files with Steam?](../wiki/How-to-verify-my-game-files-with-Steam%3F)
 
 ## Will TeknoMW3 support Special Operations, Chaos Mode, etc?
-- No, TeknoMW3 has been cancelled (hey...for now). :P
-  - You can use [TeknoMW3 2.92](../wiki/TeknoMW3-2.92) in the meantime.
+- No, TeknoMW3 has been cancelled.
+  - Hey...for now. :P
+    - You can use [TeknoMW3 2.92](../wiki/TeknoMW3-2.92) in the meantime.
 
 # How do I create my Dedicated Server?
-- [How to install TeknoMW3 Server](../wiki/Server)
-  - And for Linux (Ubuntu) read this: [Install TeknoMW3 on the Server (Linux - Ubuntu)](#)
-
-## Why doesn't my Dedicated Server appear in TeknoMW3?
-- Your ports are closed.
-- Do you have a Firewall blocking the connection
-- You've got something wrong configured.
-- You've bad base game / TeknoMW3 files.
-  - Honestly, there can be several factors. :P
+- [How to install TeknoMW3 Server (Windows)](../wiki/Server)
+- [How to install TeknoMW3 Server (Ubuntu)](XXX)
 
 ## My administrator privileges disappear. Do I have to add someone as admin every day or what?
 - Some scripts identify you by your IP/HWID, which could change after rebooting your Router or PC.
   - There's not much you can do about it, I'm sorry (you should contact the script creator and ask him for help).
 
-## My server stops working. Why?
-- Check that you've the correct files for the base game, version 1.4.382 and TeknoMW3.
-    - If it's still crashing, then a Script may be the cause (so you'll have to check one by one).
-
-## I can't find a game / I don't see the server list
-- TeknoMW3 doesn't have the Matchmaking system implemented, so searching for game like you do in Steam / Console won't work.
-  - TeknoMW3 only uses Dedicated Servers and the Server List. To enable this, you should read this: [How to enable the server list?](https://forum.teknomw3.pw/showthread.php?tid=45) ([Mirror](https://web.archive.org/web/20190103072322/https://forum.teknomw3.pw/showthread.php?tid=45))
-
-## There isn't servers in the Server List!
-- It may be that the TeknoMW3 Master Server is down, so you should wait (it will be reported in Discord when it comes back and all).
-  - Make sure you are in the **Internet** tab in the server list.
-  - Be sure to reset the **Filters** in the server list.
-  - Clean your DNS (the big `ipconfig /flushdns` in Windows, find out how to do it if you don't know how).
-  - It can also be TeknoMW3 is using the wrong Internal IPv4, you can read this to try to solve it: [What do the options in teknogods.ini mean?](../wiki/Frequently-Asked-Questions#what-do-the-options-in-teknogodsini-mean)
-
 ## I have been banned from the X server. What is your website?
 - We don't keep track of websites or server activities. If you want to get an unban you'll have to find their site from what they posted on the server or use Google. Many of the clans use "enjin", so you can try it there too.
 - The users of the TeknoMW3 Discord and Forum, especially Staff and Admins, are not affiliated with or responsible for any servers in the game. Only the server owner or the clan who is hosting the servers is responsible for actions taken there. To contact them in case of a ban or something else, try finding the specific Discord server or Website and don't ask here for help.
-
-## I join and my friend is kicked from the server?
-- They may have the same ID.
-  - One of you go to your main TeknoMW3 folder, look for a file called **teknogods.ini**, open it with Notepad and change the `ID=` line with a different letter/number (or two) to fix it; save the file and then close it.
 
 # How do I create an InfinityScript?
 - [Getting started writing plugins with InfinityScript 1.1](https://forum.teknomw3.pw/showthread.php?tid=13)
 - [Getting started writing plugins with InfinityScript 1.5](https://forum.teknomw3.pw/showthread.php?tid=16)
 - [OLD] [Getting started with writing InfinityScript plugins](https://forum.teknogods.com/viewtopic.php?f=76&t=11470)
 - [OLD] [Compiling InfinityScript plugins](https://forum.teknogods.com/viewtopic.php?f=59&t=13184)
-
-# My guns are grey / black. What can I do?
-- Your **localized_ui_mp.ff** file (found in `\zone\spanish` (or whatever language you have the game in)) isn't version 1.4.382, so you'll need to get it in version 1.4.382 (and in your language) to fix the problem.
-  - You can find this file for the game in **English**: [\zone\english\localized_ui_mp.ff](../wiki/Update-1.4.382)
-  - You can find this file for the game in **German**: [\zone\german\localized_ui_mp.ff](#../wiki/Update-1.4.382
-  - You can find this file for the game in **Italian**: [\zone\italian\localized_ui_mp.ff](../wiki/Update-1.4.382)
-  - For the **other languages**, you can try this: [How can I play TeknoMW3 in any language?](../wiki/Update-1.4.382#how-can-i-play-teknomw3-in-any-language)
-    - And yes, you will have to search for this file in Google (or another search engine).
 
 ## How can I unlock all?
 - You must use the [New TeknoMW3 Client Launcher](../blob/master/TeknoMW3/TeknoMW3%20-%20Client%20Launcher.7z), which incorporates the Unlock All option. Then put it where you have the game (replacing the old TeknoMW3_Client_Launcher.exe), and run it.
