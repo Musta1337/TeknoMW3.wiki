@@ -62,7 +62,7 @@
 5. Each time you want to start one or the other, you should copy its respective `TeknoMW3.dll` and paste it into the game folder.
 
 #### 🤖 Semi-Auto Mode
-1. You have to do the same as above ([Manual Mode](../wiki/TeknoMW3-2.92/#%EF%B8%8F-manual-mode)), but the last step will be replaced with a **Batch**. :P
+1. You have to do the same as above ([Manual Mode](../wiki/TeknoMW3-2.92#%EF%B8%8F-manual-mode), but the last step will be replaced with a **Batch**. :P
 2. Opens Notepad or another text editor.
 3. Copy and edit (the `:: Paths` part only) this code:
 ```batch
