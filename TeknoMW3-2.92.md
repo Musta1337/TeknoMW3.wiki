@@ -9,7 +9,7 @@
 - If you only want to play **Singleplayer** (SP), **Special Operations** (SO) and/or **Cooperative** (SO only), you can use **TeknoMW3 2.92**.
 - If you want to play **Multiplayer** (MP), you must use [TeknoMW3 2.8.0.4](../wiki/Client).
   - You can't have both at the same time, but you can try this: [Make TeknoMW3 2.92 and TeknoMW3 2.8.0.4 coexist
-](../wiki/TeknoMW3-2.92#make-teknomw3-292-and-teknomw3-2804-coexist)
+](../wiki/TeknoMW3-2.92#make-teknomw3-292-and-teknomw3-2804-coexist).
 
 ## Requirements
 - **Read before you do, so you don't make errors.**
@@ -22,7 +22,7 @@
 ### Note
 - **TeknoMW3** doesn't support **piracy**, this means:
   - We can' t give you game files (like Update 1.9.446).
-  - We won't help you if you've used a pirate copy (the game is [free on Steam](../wiki/Base-Game---DLC). Why do you need to use _[Lowlife repackers profiting of other peoples work].ru?_)
+  - We won't help you if you've used a pirate copy (the game is [free on Steam](../wiki/Base-Game---DLC). Why do you need to use _[Lowlife repackers profiting of other peoples work].ru?_).
 
 ## Installation Process
 1. Download and install the **[Base Game](../wiki/Base-Game---DLC)**.
@@ -32,7 +32,7 @@
 3. Copy the `iw5sp.exe` file from **Update 1.9.446**, and paste them in your game folder.
     - I recommend you to make a backup of the original file you're going to edit/replace.
 4. Download the **[TeknoMW3-292.7z](XXX)** and paste it in your game folder.
-5. Run **TeknoMW3.exe** and continue with the [Configuration Process](../wiki/TeknoMW3-2.92#configuration-process)
+5. Run **TeknoMW3.exe** and continue with the [Configuration Process](../wiki/TeknoMW3-2.92#configuration-process).
 
 ## Configuration Process
 ### As Host
@@ -62,7 +62,7 @@
 5. Each time you want to start one or the other, you should copy its respective `TeknoMW3.dll` and paste it into the game folder.
 
 #### 🤖 Semi-Auto Mode
-1. You have to do the same as above ([Manual Mode](../wiki/TeknoMW3-2.92#%EF%B8%8F-manual-mode), but the last step will be replaced with a **Batch**. :P
+1. You have to do the same as above ([Manual Mode](../wiki/TeknoMW3-2.92#%EF%B8%8F-manual-mode)), but the last step will be replaced with a **Batch**. :P
 2. Opens Notepad or another text editor.
 3. Copy and edit (the `:: Paths` part only) this code:
 ```batch
