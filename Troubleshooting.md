@@ -18,14 +18,14 @@
   - Open your **teknogods.ini** and edit the value for `FOV=XXX` and `Maxfps=XXX`, then save and close the file.
 
 ## When I start the game, I get an error saying that some .DLL file is missing on my computer / Couldn't load localization.txt / Couldn't load image xxx
-- You must repair your game with Steam (read [this](../wiki/Frequently-Asked-Questions#how-can-i-repairverify-my-game-files-with-steam) if you don't know how to do it), then you must reapply [Patch 1.4.382](../wiki/Update-1.4.382) and TeknoMW3.
+- You must repair your game with Steam (read [this](../wiki/How-to-verify-my-game-files-with-Steam%3F) if you don't know how to do it), then you must reapply [Update 1.4.382](../wiki/Update-1.4.382) and TeknoMW3.
 
 ## When I start the game, I get an error message "The application could not start correctly" and/or the Launcher is freezed showing this message "Patching Con_Maxfps"
-- You probably forgot to install [Patch 1.4.382](../wiki/Update-1.4.382), so you will have to do the solution of the previous problem.
+- You probably forgot to install [Update 1.4.382](../wiki/Update-1.4.382), so you will have to do the solution of the previous problem.
 
 ## When I join a server, I'm instantly kicked by "Invalid connection." / "Try removing your hacks." / "Try using official TeknoMW3 files."
-- Verify your game files with Steam (read [this](../wiki/Frequently-Asked-Questions#how-can-i-repairverify-my-game-files-with-steam) if you don't know how)
-- Reapply [Patch 1.4.382](../wiki/Update-1.4.382) (preferably, try to find a better link)
+- Verify your game files with Steam (read [this](../wiki/How-to-verify-my-game-files-with-Steam%3F) if you don't know how)
+- Reapply [Update 1.4.382](../wiki/Update-1.4.382) (preferably, try to find a better link)
 - Reinstall [TeknoMW3](../wiki/Frequently-Asked-Questions#where-can-i-download-the-latest-version-of-teknomw3) (make sure you're using the official and updated files)
 - Remove your **teknogods.ini** before starting the game
 
@@ -45,17 +45,22 @@
   - If the problem persists, try doing everything again but without putting your old `ID=XXXXXXXXXX` (all your statistics will be reset).
 
 ## The game starts, but all I get is a black screen.
-- Assuming you have your base game, Patch 1.4.382 and TeknoMW3 files OK: Try updating your video card drivers.
+- Assuming you have your base game, Update 1.4.382 and TeknoMW3 files OK: Try updating your video card drivers.
 
-## I can't see the servers button!
-- Read this: [How to enable the server list?](https://forum.teknomw3.pw/showthread.php?tid=45) ([Mirror](https://web.archive.org/web/20190103072322/https://forum.teknomw3.pw/showthread.php?tid=45))
+## I can't find a game / I don't see the server list
+- TeknoMW3 doesn't have the Matchmaking system implemented, so searching for game like you do in Steam / Console won't work.
+  - TeknoMW3 only uses Dedicated Servers and the Server List. To enable this, you should read this: [How to enable the server list?](../wiki/How-to-enable-the-server-list%3F)
 
-## I can see the servers button, but I don't see any servers!
+## There isn't servers in the Server List!
 - It may be that the TeknoMW3 Master Server is down, so you should wait (it will be reported in Discord when it comes back and all).
   - Make sure you are in the **Internet** tab in the server list.
   - Be sure to reset the **Filters** in the server list.
   - Clean your DNS (the big `ipconfig /flushdns` in Windows, find out how to do it if you don't know how).
   - It can also be TeknoMW3 is using the wrong Internal IPv4, you can read this to try to solve it: [What do the options in teknogods.ini mean?](../wiki/Frequently-Asked-Questions#what-do-the-options-in-teknogodsini-mean)
+
+## I join and my friend is kicked from the server
+- They may have the same ID.
+  - One of you go to your main TeknoMW3 folder, look for a file called **teknogods.ini**, open it with Notepad and change the `ID=` line with a different letter/number (or two) to fix it; save the file and then close it.
 
 ## My game's crashed!
 - Please make sure that your clantag and title don't contain spaces (or special characters, only alphanumeric).
@@ -72,10 +77,10 @@
 
 ## Matchmaking doesn't work
 - TeknoMW3 doesn't have the Matchmaking system implemented, so searching for game like you do in Steam / Console won't work.
-  - TeknoMW3 only uses Dedicated Servers and the Server List. To enable this, you should read this: [How to enable the server list?](https://forum.teknomw3.pw/showthread.php?tid=45) ([Mirror](https://web.archive.org/web/20190103072322/https://forum.teknomw3.pw/showthread.php?tid=45))
+  - TeknoMW3 only uses Dedicated Servers and the Server List. To enable this, you should read this: [How to enable the server list?](../wiki/How-to-enable-the-server-list%3F)
 
 ## I'm kicked from the server by "Impure client detected. Invalid IWD files referenced! iw_xx.iwd"
-- This's due to an incorrect version of the file mentioned in the error message; it's in your main folder. Repair your game files with Steam and reinstall TeknoMW3. Make sure that the [Patch 1.4.382](../wiki/Update-1.4.382) you're using doesn't contain that file.
+- This's due to an incorrect version of the file mentioned in the error message; it's in your main folder. Repair your game files with Steam and reinstall TeknoMW3. Make sure that the [Update 1.4.382](../wiki/Update-1.4.382) you're using doesn't contain that file.
 
 ## I can't play Singleplayer (SP) / Special Operations (SO)
 - TeknoMW3 hasn't support for both of them...at least, for now. :P
@@ -112,6 +117,10 @@ seta m_yaw "0.022"
 
 
 <h1 align="center"><br>Server-Side<br></h1>
+
+## My server stops working
+- Check that you've the correct files for the base game, version 1.4.382 and TeknoMW3.
+    - If it's still crashing, then a Script may be the cause (so you'll have to check one by one).
 
 ## My Server does not show in the Server List
 - Your server is most likely behind a NAT. This means that the packets sent to your IP are delivered to your home router and then discarded because nothing is listening on the port the packet is directed to. To fix this, you will need to [forward your router's ports](https://www.pcworld.com/article/244314/how_to_forward_ports_on_your_router.html).
@@ -168,5 +177,5 @@ seta m_yaw "0.022"
 ## When I start the game, I get an error saying that "MSVCRT.dll" or "MSVCP120.dll" is missing on my computer.
 - You must download and install the [Visual C++ 2013 Redistributable Packages (x86)](https://download.microsoft.com/download/2/E/6/2E61CFA4-993B-4DD4-91DA-3737CD5CD6E3/vcredist_x86.exe)
 
-## I can't find Patch 1.4.382
+## I can't find Update 1.4.382
 - Read this: [Downloading the 1.4.382 Patch](../wiki/Update-1.4.382)
