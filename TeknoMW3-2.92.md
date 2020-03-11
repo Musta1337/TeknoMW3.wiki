@@ -32,7 +32,7 @@
 3. Copy the `iw5sp.exe` file from **Update 1.9.446**, and paste them in your game folder.
     - I recommend you to make a backup of the original file you're going to edit/replace.
 4. Download the **[TeknoMW3-292.7z](XXX)** and paste it in your game folder.
-5. Run **TeknoMW3.exe** and continue with the [Configuration Process](../wiki//TeknoMW3-2.92#configuration-process)
+5. Run **TeknoMW3.exe** and continue with the [Configuration Process](../wiki/TeknoMW3-2.92#configuration-process)
 
 ## Configuration Process
 ### As Host
