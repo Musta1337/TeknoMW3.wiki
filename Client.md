@@ -1,7 +1,7 @@
 ## Requirements
 - **Read before you do, so you don't make errors.**
 - Internet connection (not required for a physical LAN).
-- A copy of the **[Call of Duty: Modern Warfare 3](XXX)**.
+- A copy of the **[Call of Duty: Modern Warfare 3](../wiki/Base-Game---DLC)**.
   - DLCs aren't obligatory, unless you want to play something from a DLC.
 - The `iw5mp.exe` and `zone\your-language\localized_ui_mp.ff` files from **[Update 1.4.382](../wiki/Update-1.4.382)**.
   - If you're not going to download the game in English, read this: **[How can I play TeknoMW3 in any language?](../wiki/Update-1.4.382#how-can-i-play-teknomw3-in-any-language)** If you're not able to do it, think twice before downloading the game in another language.
@@ -10,10 +10,10 @@
 ### Note
 - **TeknoMW3** doesn't support **piracy**, this means:
   - We can' t give you game files (like [Update 1.4.382](../wiki/Update-1.4.382)).
-  - We won't help you if you've used a pirate copy (the game is [free on Steam](XXX). Why do you need to use _[Lowlife repackers profiting of other peoples work].ru?_)
+  - We won't help you if you've used a pirate copy (the game is [free on Steam](../wiki/Base-Game---DLC). Why do you need to use _[Lowlife repackers profiting of other peoples work].ru?_)
 
 ## Installation Process
-1. Download and install the **[Base Game](XXX)**.
+1. Download and install the **[Base Game](../wiki/Base-Game---DLC)**.
     - You may need to manually install the **[Visual C++ 2008 Redistributable](https://www.microsoft.com/en-US/download/details.aspx?id=29)** (`vcredist_x86.exe`) and **[DirectX](https://www.microsoft.com/en-US/download/details.aspx?id=35)** (`DXSETUP.exe`) from the `Redist` folder.
 2. Go to where you have the base game (`\steamapps\common\Call of Duty Modern Warfare 3`) and copy the entire folder. Then paste it somewhere else.
     - A simple path, like: `C:\Games\CoD MW 3` This is where you'll install everything (step 3 onwards).
