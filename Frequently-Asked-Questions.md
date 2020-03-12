@@ -3,10 +3,11 @@
   - Hey...for now. :P
 
 ## Where can I download the latest version of TeknoMW3?
-- You can use the [New TeknoMW3 Client Launcher](../blob/master/TeknoMW3/TeknoMW3%20-%20Client%20Launcher.7z) to always get the latest version.
+- You can use the [New TeknoMW3 Client Launcher](../blob/master/TeknoMW3/New-TeknoMW3-Client-Launcher.zip) to always get the latest version.
   - It will download all the TeknoMW3 files (client and server).
-- You can use the [TeknoMW3 (v2.8.0.5b)](https://mega.nz/#!Up1DTKqa!O_0IB8F6-hJSFjG8aClw_5rduwkvm4d33ydtXNkCmdg).
+- You can use the [TeknoMW3 - 2.8.0.4b - Farewell Release](https://mega.nz/#!YokxVCrB!0nHxk43vgvdeoRMVmgRTkpWE5Y11glK8gB5C0MrIpgQ).
   - All the TeknoMW3 files, in case the Launcher can't download the files due to server problems.
+    - You can add the [TeknoMW3 - 2.8.0.5b](../blob/master/TeknoMW3/TeknoMW3-2805b.zip) (only for servers).
 
 ## Where can I download the Base Game, DLCs, Update 1.4.382 and Update 1.9.446?
 - For the **Base Game**, read this: [Downloading the Base Game](../wiki/Base-Game---DLC#downloading-the-base-game).
@@ -41,9 +42,9 @@
 ## How can I find the DEMO? I need it to appeal a ban!
 - First of all, remember to have **ACTIVATED** that option. Open the game, go to **Options** and in **Video** you get **Theater Recording**...this should be in **Enabled** ([Image](https://images2.imgbox.com/4b/00/QxDpu7f0_o.png)).
   - Once you have that, every time you play the game the demo starts to be recorded (if you quit with <kbd>Alt</kbd> + <kbd>F4</kbd> or things like that, the demo probably won't be saved).
-1. Download the **[Demo Info.7z](../blob/master/Resources/Tools/Demo%20Info.7z)** file.
+1. Download the **[Demo-Info.zip](../blob/master/Resources/Tools/Demo-Info.zip)** file.
 2. Go to your game folder.
-3. Go to the `main` folder, and extract here the `Demo Info.7z`.
+3. Go to the `main` folder, and extract here the `Demo-Info.zip`.
 4. Go to the `Demo Info` folder, and extract the file `MSCOMCTL.OCX` (which is inside the `MSCOMCTL.zip` file) in `C:\Windows\SysWOW64`.
 5. Open a `cmd.exe` as administrator and write this:
 ```batch
@@ -71,7 +72,7 @@ regsvr32.exe MSCOMCTL.OCX
 - **Option A** | [Reference GIF](https://gfycat.com/loathsomedishonestfreshwatereel)
   - Create a folder named `images`.
   - Move `weapon_scar_l_col.iwi`, `weapon_scar_l_nml.iwi` and `~weapon_scar_l_spc-r47g47b47&~6f808f9a.iwi` to the `images` folder we just created.
-  - Download the [IWD-Generator.zip](https://mega.nz/#!o58j1SRD!xMmNPO9o9SY5Q_R0y3OPWVcQgZRPXJmRtrVK42_GCfI) and extract its content in the same folder where we have the `images` folder.
+  - Download the [IWD-Generator.zip](../blob/master/Resources/Tools/IWD-Generator.zip) and extract its content in the same folder where we have the `images` folder.
     - You should have something [like this](https://i.imgur.com/sbb7bE0.png).
   - We edit the `IWD-Generator.bat` to modify `z_xxx.iwd XXX` for the name we want our IWD to have, and the name of the folder to add to it.
     - In this case: `z_Scar-L-RHR.iwd images`
@@ -104,7 +105,7 @@ regsvr32.exe MSCOMCTL.OCX
 - [OLD] [Compiling InfinityScript plugins](https://forum.teknogods.com/viewtopic.php?f=59&t=13184)
 
 ## How can I unlock all?
-- You must use the [New TeknoMW3 Client Launcher](../blob/master/TeknoMW3/TeknoMW3%20-%20Client%20Launcher.7z), which incorporates the Unlock All option. Then put it where you have the game (replacing the old TeknoMW3_Client_Launcher.exe), and run it.
+- You must use the [New TeknoMW3 Client Launcher](../wiki/Frequently-Asked-Questions#where-can-i-download-the-latest-version-of-teknomw3), which incorporates the Unlock All option. Then put it where you have the game (replacing the old TeknoMW3_Client_Launcher.exe), and run it.
 1. Select **Settings**, edit **Unlock all - Level** and **Unlock All - Prestige**, and finally click **Save** to save the Level and Prestige you want to have in the game; now click **Play**.
 2. When you are in the game, you must click **PLAY** and wait for him to finish "connecting to online services".
 3. Minimize the game, and in the Launcher (which's still open) you must click **Unlock All**.
@@ -120,7 +121,7 @@ For now this option is **bugged**, and although everything is unlocked...there'r
 &nbsp;&nbsp;\* For example: MP7 and MP9 -> Join a game -> Select MP7 and MP9 class -> Spawn -> Ready, I already have MP7 and MP9 with their highest level.
 
 ## How do I unlock the Marine and Winter camouflages?
-1. Download and extract the [BTF Elite Trainer.7z](https://www.mediafire.com/file/u85g05uid13zk2q/BTF_Elite_Trainer.7z/file) ([VirusTotal](https://www.virustotal.com/#/file/7993eac06368192e68d848fbf09cbd4a3997986d0a87af599371daf480ff33ec/detection)).
+1. Download and extract the [BTF-Elite-Trainer.zip](../blob/master/Resources/Tools/BTF-Elite-Trainer.zip).
 2. Start **TeknoMW3**, click on **PLAY** and wait for the end of **Connecting to online services**.
 3. Edit your classes first.
 4. Open `BTF MW3 Elite Trainer.exe` (you may need to do this as an administrator) and click on the arrows to the right.
