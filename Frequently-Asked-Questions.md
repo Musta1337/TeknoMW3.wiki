@@ -57,6 +57,46 @@ regsvr32.exe MSCOMCTL.OCX
 9. You will see that you get the name of the demo (`x00ba_5c1e97f8.demo` for example) in the same order as the game.
 10. Use your head a little to find the right file, and give it to the one who's asking.
 
+## How can I create textures / skins / camouflages?
+- You can't create them, but you can modify the ones that already exist.
+- To edit, you can watch these videos:
+  - [How To Make A MW3 Custom Camo](https://www.youtube.com/watch?v=3GVqZXM_QwE)
+  - [How To Make A Custom Emblem & Title](https://www.youtube.com/watch?v=694FwcB4yq0)
+  - [How To Make A Custom Map Loading Screen](https://www.youtube.com/watch?v=f_Ml_5Wej6o)
+    - Not all files are edited/saved in the same way...maybe you can edit all camouflages without problems (with the same settings), but then you try to edit a wall texture and it doesn't let you.
+
+## How can I install textures / skins / camouflages?
+- I will use as example the [Scar-L | Red Hex Redux](https://gamebanana.com/skins/172157), which was made with Option A (let's pretend that he gave 3 `.iwi` files only).
+  - Maybe it's helpful if you read first and do it later.
+- **Option A** | [Reference GIF](https://gfycat.com/loathsomedishonestfreshwatereel)
+  - Create a folder named `images`.
+  - Move `weapon_scar_l_col.iwi`, `weapon_scar_l_nml.iwi` and `~weapon_scar_l_spc-r47g47b47&~6f808f9a.iwi` to the `images` folder we just created.
+  - Download the [IWD-Generator.zip](https://mega.nz/#!o58j1SRD!xMmNPO9o9SY5Q_R0y3OPWVcQgZRPXJmRtrVK42_GCfI) and extract its content in the same folder where we have the `images` folder.
+    - You should have something [like this](https://i.imgur.com/sbb7bE0.png).
+  - We edit the `IWD-Generator.bat` to modify `z_xxx.iwd XXX` for the name we want our IWD to have, and the name of the folder to add to it.
+    - In this case: `z_Scar-L-RHR.iwd images`
+  - We start the `IWD-Generator.bat` and that's it, we will see that a `z_Scar-L-RHR.iwd` has been created containing a folder named `images` and inside it the 3 `.iwi` we put.
+  - Now we must move our `z_Scar-L-RHR.iwd` to the `main` folder of the game and everything would be finished.
+    - For example: `C:\Games\CoD MW 3\main`
+- **Option B** | [Reference GIF](https://gfycat.com/digitallargeamazonparrot-iwd-iw5)
+  - Let's go to the `main` folder of the game.
+    - For example: `C:\Games\CoD MW 3\main`
+  - We open `iw_06.iwd` with [7-Zip](https://www.7-zip.org/), [WinRAR](https://www.rarlab.com/) or other.
+  - We open the `images` folder, move our `weapon_scar_l_col.iwi` and `weapon_scar_l_nml.iwi` inside and accept the possible prompt about replacing the files / adding them / etc.
+  - Now we open the `iw_10.iwd`, go to the `images` folder, move only the `~weapon_scar_l_spc-r47g47b47&~6f808f9a.iwi` inside and accept the possible prompt about replacing the files / adding them / etc.
+  - And that's it, everything would be ready.
+- **Notice**
+  - Yes, the IWD are **ZIP** files.
+    - They can be uncompressed or with Deflate compression (and no password, file encryption, etc).
+  - The reason for writing `z_xxx.iwd` is to make this IWD the last to load.
+    - If you need it to be the first, you can try `a_xxx.iwd`.
+  - You must respect the IWD structure, especially if you are going to create one (**Option A**).
+    - Look at [this image](https://i.imgur.com/YEtcTMS.png) to understand it a little better.
+  - In the `IWD-Generator.bat` you can copy several times the same line and edit only the folder/file to add, in case you need to add more than a simple images folder.
+    - [Example image](https://i.imgur.com/7xFj3KN.png).
+  - If you are forced to edit the original **IWD**, it's recommended to make a backup.
+    - Don't forget to change the extension (`iw_00-old.iwd` will be able to load while `iw_00.iwd.bak` will not).
+
 # How do I create an InfinityScript?
 - [Getting started writing plugins with InfinityScript 1.1](https://forum.teknomw3.pw/showthread.php?tid=13)
 - [Getting started writing plugins with InfinityScript 1.5](https://forum.teknomw3.pw/showthread.php?tid=16)
