@@ -5,7 +5,7 @@
   - Go to game directory and make folder named **dw** and another folder called **players2** and try to run the game.
 - **Solution 2**
   - Download the [Hotfix Launcher for TeknoMW3](https://teknogods.com/wp-content/TeknoMW3_Client_Launcher_for_2.8.0.4b.7z) and install in game directory.
-  - You can also try the [New TeknoMW3 Client Launcher](../blob/master/TeknoMW3/TeknoMW3%20-%20Client%20Launcher.7z).
+  - You can also try the [New TeknoMW3 Client Launcher](../wiki/Frequently-Asked-Questions#where-can-i-download-the-latest-version-of-teknomw3).
 - **Solution 3**
   - Critical Situation: Use this solution if the listed above solutions doesn't work.
     - Rename **TeknoMW3C.dll** to **steam_api.dll** (make a backup of this file) and make changes in **teknogods.ini** as you like and run game from **iw5mp.exe** instead of TeknoMW3 Launcher.
@@ -13,7 +13,7 @@
 ## My FPS and FOV values aren't saved
 - **Solution 1**
   - Download the [Hotfix Launcher for TeknoMW3](https://teknogods.com/wp-content/TeknoMW3_Client_Launcher_for_2.8.0.4b.7z) and install in game directory.
-  - You can also try the [New TeknoMW3 Client Launcher](../blob/master/TeknoMW3/TeknoMW3%20-%20Client%20Launcher.7z).
+  - You can also try the [New TeknoMW3 Client Launcher](../wiki/Frequently-Asked-Questions#where-can-i-download-the-latest-version-of-teknomw3).
 - **Solution 2**
   - Open your **teknogods.ini** and edit the value for `FOV=XXX` and `Maxfps=XXX`, then save and close the file.
 
