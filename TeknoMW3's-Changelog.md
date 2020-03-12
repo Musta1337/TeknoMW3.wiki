@@ -255,7 +255,7 @@ For example: if (args[“name”].ToLower().Contains(“hax”)) { Utilities.Set
 ## 2.8.0.4b - [Link](https://teknogods.com/?p=1904)
 - “TeknoMW3_Client_Launcher.exe” had a small bug that made it impossible to set FOV other than 90 & a small crash if “dw” folder was missing.
 
-## 2.8.0.4b - Farewell Release - [Link](#)
+## 2.8.0.4b - Farewell Release - [Link](https://mega.nz/#!YokxVCrB!0nHxk43vgvdeoRMVmgRTkpWE5Y11glK8gB5C0MrIpgQ)
 - A new version that will fix a number of critical bugs in the game code (Thanks IW!) will be released ASAP.
 - For now, an RCE HotFix has been applied.
 - New INI option under:
@@ -264,7 +264,7 @@ For example: if (args[“name”].ToLower().Contains(“hax”)) { Utilities.Set
 HPAllowed=true
 ```
 
-## New Launcher - [Link](https://mega.nz/#!E5lHUIwK!oR2sUWIYnK1XoPrnNyGTQ531YPTTgndsBVzBNR98kLU)
+## New Launcher - [Link](../blob/master/TeknoMW3/New-TeknoMW3-Client-Launcher.zip)
 - Launcher can self update.
 - Launcher will keep client and server files up to date.
 - Missing or Corrupted files will be replaced with new files. (TeknoMW3 Client/Server Files only)
@@ -274,7 +274,7 @@ HPAllowed=true
 - User Preferred Prestige level and In-game Level.
 - Introducing Discord Rich Presence to TeknoMW3. Displays user information of Current server, Server map, Server maxclient, Server current clients count and Server current mode.
 
-## 2.8.0.5b - [Link](https://mega.nz/#!Up1DTKqa!O_0IB8F6-hJSFjG8aClw_5rduwkvm4d33ydtXNkCmdg)
+## 2.8.0.5b - [Link](../blob/master/TeknoMW3/TeknoMW3-2805b.zip)
 - Update for dedicated servers, not for clients!
   - But the link includes the latest launcher version, as well as the TeknoMW3 files.
 - We have fixed several stability issues that users faced and different methods which resulted in server crash.
