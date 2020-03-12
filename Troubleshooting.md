@@ -175,7 +175,7 @@ seta m_yaw "0.022"
   - Remember that this project is being developed by very few, added to the fact that they use their free time (which can be little) and that you have to test that everything works...and if something fails, find what fails, correct it, blablabla...I think there is no need to explain. e,é
 
 ## When I start the game, I get an error saying that "MSVCRT.dll" or "MSVCP120.dll" is missing on my computer.
-- You must download and install the [Visual C++ 2013 Redistributable Packages (x86)](https://download.microsoft.com/download/2/E/6/2E61CFA4-993B-4DD4-91DA-3737CD5CD6E3/vcredist_x86.exe)
+- You must download and install the [Visual C++ 2013 Redistributable Packages (x86)](https://www.microsoft.com/en-US/download/details.aspx?id=40784)
 
 ## I can't find Update 1.4.382
 - Read this: [Downloading the 1.4.382 Patch](../wiki/Update-1.4.382)
