@@ -78,13 +78,13 @@ sudo apt install --install-recommends winehq-devel
 
 ### Installation for Ubuntu 18.04.4 LTS
 ```sh
-# -------------------------- NOTICE --------------------------
+# ------------------------ NOTICE ------------------------
 # - I've only tried it on a VM, using Ubuntu Desktop (x64)
 # - If you get "ntlm_auth was not found or is outdated" when you start the server, you can install it using: sudo apt-get install winbind
 #   * But I haven't checked if it affects anything, having it or not.
 # - Credits for https://tecadmin.net/install-wine-on-ubuntu/
 #   * It also works for Ubuntu 19.10 and 16.04.6 LTS (you don't need to install PPA in either of them).
-# ----------------------------------------------------------
+# --------------------------------------------------------
 
 # If the system is x64, the x86 architecture must be enabled.
 sudo dpkg --add-architecture i386
