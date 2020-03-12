@@ -38,6 +38,25 @@
 - We don't keep track of websites or server activities. If you want to get an unban you'll have to find their site from what they posted on the server or use Google. Many of the clans use "enjin", so you can try it there too.
 - The users of the TeknoMW3 Discord and Forum, especially Staff and Admins, are not affiliated with or responsible for any servers in the game. Only the server owner or the clan who is hosting the servers is responsible for actions taken there. To contact them in case of a ban or something else, try finding the specific Discord server or Website and don't ask here for help.
 
+## How can I find the DEMO? I need it to appeal a ban!
+- First of all, remember to have **ACTIVATED** that option. Open the game, go to **Options** and in **Video** you get **Theater Recording**...this should be in **Enabled** ([Image](https://images2.imgbox.com/4b/00/QxDpu7f0_o.png)).
+  - Once you have that, every time you play the game the demo starts to be recorded (if you quit with <kbd>Alt</kbd> + <kbd>F4</kbd> or things like that, the demo probably won't be saved).
+1. Download the **[Demo Info.7z](XXX)** file.
+2. Go to your game folder.
+3. Go to the `main` folder, and extract here the `Demo Info.7z`.
+4. Go to the `Demo Info` folder, and extract the file `MSCOMCTL.OCX` (which is inside the `MSCOMCTL.zip` file) in `C:\Windows\SysWOW64`.
+5. Open a `cmd.exe` as administrator and write this:
+```batch
+CD /D "C:\Windows\SysWOW64"
+regsvr32.exe MSCOMCTL.OCX
+:: You're supposed to get a window that says "DllRegisterServer in mscomctl.ocx succeeded" :P 
+```
+6. Start the game, go to **Options** and in **Video** put **Display Mode** in **Windowed (No Border)**.
+7. Go to **Vault** and then **Theater**.
+8. Run `mw3demoinfo.exe`, and click on **Set demo's folder** (obviously, select the `demo` folder).
+9. You will see that you get the name of the demo (`x00ba_5c1e97f8.demo` for example) in the same order as the game.
+10. Use your head a little to find the right file, and give it to the one who's asking.
+
 # How do I create an InfinityScript?
 - [Getting started writing plugins with InfinityScript 1.1](https://forum.teknomw3.pw/showthread.php?tid=13)
 - [Getting started writing plugins with InfinityScript 1.5](https://forum.teknomw3.pw/showthread.php?tid=16)
