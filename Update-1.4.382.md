@@ -40,7 +40,7 @@ Unfortunately, the developer doesn't make older versions of the game available, 
 - Download **Update 1.4.382**, copy its `zone\english\localized_ui_mp.ff` and paste it into your `zone\spanish`.
 
 ### Step 2
-- Download and extract the **[TeknoMW3-MultiLang-Generator.7z](../blob/master/Resources/Tools/TeknoMW3-MultiLang-Generator.7z)**.
+- Download and extract the **[TeknoMW3-MultiLang-Generator.zip](../blob/master/Resources/Tools/TeknoMW3-MultiLang-Generator.zip)**.
   - You may need [7-Zip](https://www.7-zip.org/), [WinRAR](https://www.rarlab.com/) or other to extract .
 - Move the `7za.exe` and `MultiLang-Generator.bat` to the `main` folder.
 - Run `MultiLang-Generator.bat`.
