@@ -15,7 +15,7 @@
 - You must open the port you use with the command `net_port` (default: 27016) to allow players to connect to your server.
 - You must open the port you use with the command `net_masterServerPort` (default: 27017) to allow your server to appear in the list of servers.
 - TeknoMW3 isn't officially compatible with **Linux**, but you can Hex-Edit the `iw5mp_server.exe` to use the `TeknoMW3S.dll` instead of `steam_api.dll` (they almost always save it with the name `iw5mp_server_wine.exe`, and this is to **NOT** have to use the **TeknoMW3_Server_Launcher.exe**).
-  - You can read **[this guide for Ubuntu](XXX)**.
+  - You can read **[this guide for Ubuntu](../wiki/Server-Ubuntu)**.
 
 ## Installation Process
 1. Download and install the **[Base Game](../wiki/Base-Game---DLC)**.
