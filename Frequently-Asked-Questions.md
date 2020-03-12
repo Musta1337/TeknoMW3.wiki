@@ -29,7 +29,7 @@
 
 # How do I create my Dedicated Server?
 - [How to install TeknoMW3 Server (Windows)](../wiki/Server)
-- [How to install TeknoMW3 Server (Ubuntu)](XXX)
+- [How to install TeknoMW3 Server (Ubuntu)](../wiki/Server-Ubuntu)
 
 ## My administrator privileges disappear. Do I have to add someone as admin every day or what?
 - Some scripts identify you by your IP/HWID, which could change after rebooting your Router or PC.
