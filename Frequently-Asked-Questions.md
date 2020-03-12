@@ -41,7 +41,7 @@
 ## How can I find the DEMO? I need it to appeal a ban!
 - First of all, remember to have **ACTIVATED** that option. Open the game, go to **Options** and in **Video** you get **Theater Recording**...this should be in **Enabled** ([Image](https://images2.imgbox.com/4b/00/QxDpu7f0_o.png)).
   - Once you have that, every time you play the game the demo starts to be recorded (if you quit with <kbd>Alt</kbd> + <kbd>F4</kbd> or things like that, the demo probably won't be saved).
-1. Download the **[Demo Info.7z](XXX)** file.
+1. Download the **[Demo Info.7z](../blob/master/Resources/Tools/Demo%20Info.7z)** file.
 2. Go to your game folder.
 3. Go to the `main` folder, and extract here the `Demo Info.7z`.
 4. Go to the `Demo Info` folder, and extract the file `MSCOMCTL.OCX` (which is inside the `MSCOMCTL.zip` file) in `C:\Windows\SysWOW64`.
