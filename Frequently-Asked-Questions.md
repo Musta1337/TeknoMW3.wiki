@@ -119,6 +119,14 @@ For now this option is **bugged**, and although everything is unlocked...there'r
 **The second** is more tedious, since the weapon you appear with when you play will automatically have its maximum level.\
 &nbsp;&nbsp;\* For example: MP7 and MP9 -> Join a game -> Select MP7 and MP9 class -> Spawn -> Ready, I already have MP7 and MP9 with their highest level.
 
+## How do I unlock the Marine and Winter camouflages?
+1. Download and extract the [BTF Elite Trainer.7z](https://www.mediafire.com/file/u85g05uid13zk2q/BTF_Elite_Trainer.7z/file) ([VirusTotal](https://www.virustotal.com/#/file/7993eac06368192e68d848fbf09cbd4a3997986d0a87af599371daf480ff33ec/detection)).
+2. Start **TeknoMW3**, click on **PLAY** and wait for the end of **Connecting to online services**.
+3. Edit your classes first.
+4. Open `BTF MW3 Elite Trainer.exe` (you may need to do this as an administrator) and click on the arrows to the right.
+5. Select the camouflage you want in Class X and click on **Setta Custom Camos!**
+6. Ready. :P 
+
 ## How can I reset my statistics and/or delete my profile?
 - You must delete the **dw** folder (or inside it, delete all **.stat** files).
 - You must delete the **players2** folder (or inside it, delete all **.iw5** files).
