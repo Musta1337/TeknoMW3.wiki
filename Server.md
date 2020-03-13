@@ -6,7 +6,7 @@
 - The `iw5mp_server.exe` file from **[Update 1.4.382](../wiki/Update-1.4.382)**.
 - Allow `TeknoMW3_Server_Launcher.exe` and `iw5mp_server.exe` in **Windows Firewall** (and any other Firewall you've in use).
 - Open the necessary ports in your Router.
-  - You will have to find out how to do it, something like `Linksys E900 open ports` on Google (where `Linksys E900` would be the name of your Router).
+  - You will have to find out how to do it, something like `Linksys E900 open ports` on Google (where `Linksys E900` would be the name of your Router). But here's a [Possible guide](https://www.pcworld.com/article/244314/how-to-forward-ports-on-your-router.html) (and [another possible guide](https://portforward.com/help/call-of-duty-modern-warfare-3/)).
 
 ### Note
 - **TeknoMW3** doesn't support **piracy**, this means:
