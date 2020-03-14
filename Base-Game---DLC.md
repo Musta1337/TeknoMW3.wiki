@@ -20,7 +20,7 @@
 ## Downloading the DLCs
 1. We can't help you, you can [Google](https://www.google.com/) it.
 2. I can only tell you, that DLCs are affected by language.
-    - Iif you have the game in Spanish and download the DLCs in English, you may find certain errors or they may not work.
+    - If you have the game in Spanish and download the DLCs in English, you may find certain errors or they may not work.
       - But it only affects the SP/SO, for the MP it doesn't matter.
 
 ## Downloading the Update 1.4.382
