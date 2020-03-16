@@ -19,6 +19,15 @@
 - Because it could constitute copyright infringement and allow Activision to persecute us for criminal acts (and most likely shut us down).
   - This's exactly what happened with the FourDeltaOne (4D1) project, which made game files available to everyone.
 
+## Can I have the Steam game and TeknoMW3 in the same folder?
+- No, since TeknoMW3 needs the [Update 1.4.382](../wiki/Update-1.4.382).
+  - But you can try this: [Steam and TeknoMW3 using Symbolic Link](../wiki/Steam-and-TeknoMW3-using-Symbolic-Link).
+
+## Can I get VAC or Game Ban for using TeknoMW3?
+- No, since they use different servers.
+  - I'm not sure if modifying/replacing the files, Steam will allow you to start the game and this could cause problems.
+    - This is why you are told (in the installation guide) to copy the game elsewhere, or to try this: [Steam and TeknoMW3 using Symbolic Link](../wiki/Steam-and-TeknoMW3-using-Symbolic-Link).
+
 ## How can I repair/verify my game files with Steam?
 - Read this: [How to verify my game files with Steam?](../wiki/How-to-verify-my-game-files-with-Steam%3F)
 
