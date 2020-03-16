@@ -116,19 +116,21 @@ regsvr32.exe MSCOMCTL.OCX
 
 ## How can I unlock all?
 - You must use the [New TeknoMW3 Client Launcher](../wiki/Frequently-Asked-Questions#where-can-i-download-the-latest-version-of-teknomw3), which incorporates the Unlock All option. Then put it where you have the game (replacing the old TeknoMW3_Client_Launcher.exe), and run it.
-1. Select **Settings**, edit **Unlock all - Level** and **Unlock All - Prestige**, and finally click **Save** to save the Level and Prestige you want to have in the game; now click **Play**.
-2. When you are in the game, you must click **PLAY** and wait for him to finish "connecting to online services".
-3. Minimize the game, and in the Launcher (which's still open) you must click **Unlock All**.
-4. Now you can go back to the game to edit your classes, title, emblem, etc.
+- Select **Settings**, edit **Unlock all - Level** and **Unlock All - Prestige**, and finally click **Save** to save the Level and Prestige you want to have in the game; now click **Play**.
+- When you are in the game, you must click **PLAY** and wait for him to finish "connecting to online services".
+- Minimize the game, and in the Launcher (which's still open) you must click **Unlock All**.
+- Now you can go back to the game to edit your classes, title, emblem, etc.
 
-### NOTE
-For now this option is **bugged**, and although everything is unlocked...there're two things that aren't done instantly:\
-\- **Title** / **Emblem**\
-\- **Weapon Level**\
-\
-**The first one** is solved easy, you enter **Prestige Shop** and buy **Regular package**, **Hardened package** and **Veteran package**.\
-**The second** is more tedious, since the weapon you appear with when you play will automatically have its maximum level.\
-&nbsp;&nbsp;\* For example: MP7 and MP9 -> Join a game -> Select MP7 and MP9 class -> Spawn -> Ready, I already have MP7 and MP9 with their highest level.
+<blockquote>
+<p><b>⚠️ Notice</b><br>
+For now this option is <b>bugged</b>, and although everything is unlocked...there're two things that aren't done instantly:<br>
+<b>- Title / Emblem</b><br>
+<b>- Weapon Level</b><br>
+<br>
+<b>The first one</b> sis solved easy, you enter <b>Prestige Shop</b> and buy <b>Regular package</b>, <b>Hardened package</b> and <b>Veteran package</b>.<br>
+<b>The second</b> is more tedious, since the weapon you appear with when you play will automatically have its maximum level.<br>
+<b>*</b> For example: MP7 and MP9 -> Join a game -> Select MP7 and MP9 class -> Spawn -> Ready, I already have MP7 and MP9 with their highest level.</p>
+</blockquote>
 
 ## How do I unlock the Marine and Winter camouflages?
 1. Download and extract the [BTF-Elite-Trainer.zip](../blob/master/Resources/Tools/BTF-Elite-Trainer.zip).
@@ -139,9 +141,10 @@ For now this option is **bugged**, and although everything is unlocked...there'r
 6. Ready. :P 
 
 ## How can I reset my statistics and/or delete my profile?
-- You must delete the **dw** folder (or inside it, delete all **.stat** files).
-- You must delete the **players2** folder (or inside it, delete all **.iw5** files).
-- **[OPTIONAL]** You must delete the **teknogods.ini** file (or inside it, change the value of your **ID**).
+- You must delete the `dw` folder (or inside it, delete all `.stat` files).
+- You must delete the `players2` folder (or inside it, delete all `.iw5` files).
+- **[OPTIONAL]** You must delete the `teknogods.ini` file (or inside it, change the value of your `ID`).
+  - Obviously, if you want to save, you must save everything (`.stat`, `.iw5` e `ID`).
 
 ## How can I select my Title from the Launcher?
 - Unfortunately there is no "Preview" of the **Clan Title** number that we can assign from the Launcher. So my recommendation is to put the game in **Window Mode** (with or without borders) and use the Table below as a reference. :P
@@ -176,7 +179,7 @@ For now this option is **bugged**, and although everything is unlocked...there'r
   - Ah, yes. You can look at this link as a reference in case you don't want to do "many" calculus: [Playercard/Modern Warfare 3 Emblems](http://callofduty.wikia.com/wiki/Playercard/Modern_Warfare_3_Emblems)
 
 ## What do the options in teknogods.ini mean?
-- The **teknogods.ini** is generated once you open the game, although there are some "hidden" options.
+- The `teknogods.ini` is generated once you open the game, although there are some "hidden" options.
   - You may need to edit these options because Launcher doesn't work for you or some other reason. :P
 ```ini
 [Settings]
