@@ -45,8 +45,9 @@
   - There's not much you can do about it, I'm sorry (you should contact the script creator and ask him for help).
 
 ## I have been banned from the X server. What is your website?
-- We don't keep track of websites or server activities. If you want to get an unban you'll have to find their site from what they posted on the server or use Google. Many of the clans use "enjin", so you can try it there too.
-- The users of the TeknoMW3 Discord and Forum, especially Staff and Admins, are not affiliated with or responsible for any servers in the game. Only the server owner or the clan who is hosting the servers is responsible for actions taken there. To contact them in case of a ban or something else, try finding the specific Discord server or Website and don't ask here for help.
+- The users of the TeknoMW3 Discord and Forum, especially Staff and Admins, are not affiliated with or responsible for any servers in the game.
+- Only the server owner or the clan who is hosting the servers is responsible for actions taken there.
+  - To contact them in case of a ban or something else, try finding the specific Discord server or Website and don't ask here for help.
 
 ## How can I find the DEMO? I need it to appeal a ban!
 - First of all, remember to have **ACTIVATED** that option. Open the game, go to **Options** and in **Video** you get **Theater Recording**...this should be in **Enabled** ([Image](https://images2.imgbox.com/4b/00/QxDpu7f0_o.png)).
