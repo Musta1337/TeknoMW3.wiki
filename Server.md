@@ -82,6 +82,11 @@ banclient
 ban
 
 
+// Removing a player's temporary/permanent ban
+// Tip: type unban in the server console to find out how to use this command
+unban
+
+
 // Shuts down the server
 killserver
 
