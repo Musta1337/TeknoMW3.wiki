@@ -1,9 +1,8 @@
 <blockquote>
 <p><b>⚠️ Notice</b><br>
-<b>-</b> This hasn't been 100% tested.<br>
-&nbsp;&nbsp;<b>*</b> It should work fine.<br>
-<b>-</b> The idea is that you can have your copy of the game on Steam and TeknoMW3 without problems.<br>
-&nbsp;&nbsp;<b>*</b> Nothing about having 2 copies of the base game (one for Steam and one for TeknoMW3).</p>
+<b>-</b> This works, but it may be for slightly advanced users.<br>
+<b>-</b> The idea of this, is that you can have a single copy of the game for Steam, TeknoMW3, etc. without problems.<br>
+&nbsp;&nbsp;<b>*</b> Nothing about having a copy for Steam, another for TeknoMW3, etc.</p>
 </blockquote>
 
 ## Requirements
