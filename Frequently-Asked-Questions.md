@@ -3,7 +3,7 @@
   - Hey...for now. :P
 
 ## Where can I download the latest version of TeknoMW3?
-- You can use the [New TeknoMW3 Client Launcher](../blob/master/TeknoMW3/New-TeknoMW3-Client-Launcher.zip) to always get the latest version.
+- You can use the [New TeknoMW3 Client Launcher](http://updates.teknogods.com/client/TeknoMW3_Client_Launcher.exe) ([Mirror](../blob/master/TeknoMW3/New-TeknoMW3-Client-Launcher.zip)) to always get the latest version.
   - It will download all the TeknoMW3 files (client and server).
 - You can use the [TeknoMW3 - 2.8.0.4b - Farewell Release](https://mega.nz/#!YokxVCrB!0nHxk43vgvdeoRMVmgRTkpWE5Y11glK8gB5C0MrIpgQ).
   - All the TeknoMW3 files, in case the Launcher can't download the files due to server problems.
