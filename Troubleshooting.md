@@ -135,8 +135,7 @@ seta m_yaw "0.022"
   - If the previous option hasn't worked, and you've nothing blocking TeknoMW3...read this: [What do the options in teknogods.ini mean?](../wiki/Frequently-Asked-Questions#what-do-the-options-in-teknogodsini-mean)
 
 ## When I try to connect to my server, I get this message: Unable to connect to host
-- Make sure that your server is visible in the Server List ([My Server does not show in the Server List](../Troubleshooting
-#my-server-does-not-show-in-the-server-list), solving that's the best known way to fix this error.
+- Make sure that your server is visible in the Server List ([My Server does not show in the Server List](../wiki/Troubleshooting#my-server-does-not-show-in-the-server-list)), solving that's the best known way to fix this error.
 - If the problem persists, change the `net_port` and `net_masterServerPort` (you will have to open these ports in your Router, allow in the Firewall, etc.).
 - If the problem still persists...try disabling all the Scripts, maybe some of them are causing the problem.
   - If the problem persists, I recommend you go to the Discord and ask for support (or post a thread in the Forum)...and explain that you have already tried all the steps.
