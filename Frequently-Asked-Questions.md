@@ -28,6 +28,26 @@
   - I'm not sure if modifying/replacing the files, Steam will allow you to start the game and this could cause problems.
     - This is why you are told (in the installation guide) to copy the game elsewhere, or to try this: [Steam and TeknoMW3 using Symbolic Link](../wiki/Steam-and-TeknoMW3-using-Symbolic-Link).
 
+## What's all that about RCE? Is my PC in danger while playing on TeknoMW3?
+- **What is RCE?**
+  - **R**emote **C**ode **E**xecution allows arbitrary code from an attacker to run on a remote client.
+    - This is only made possible by poorly engineered code.
+- **Should I be worried about RCE exploits on TeknoMW3?**
+  - In short, the answer is **no**.
+    - To this date, all known RCE exploits in CoD: MW 3 have been patched in TeknoMW3.
+- **What if a new RCE exploit is discovered?**
+  - If a new exploit is discovered, the development team will take action as soon as possible.
+    - If you are ever at risk, the TeknoMW3 staff will advise the community on the appropriate action to take until a patch is published.
+- **Anything else I need to know?**
+  - As a **Client**, the only bad thing that can happen to you is:
+    - You're playing a match and a funny guy crashes your game.
+    - You join a server and it modifies your CFG (FOV, FilmTweaks, etc.).
+  - As a **Server**, the only bad thing that can happen to you is:
+    - A funny guy crashes your server.
+- **Any more?**
+  - Listen to the message from **LASTEST NEWS**: Wait for [this message](https://i.imgur.com/bVYEcXu.png) to appear before you do anything.
+  - You have some options about security / avoid certain modifications: [sv_protectedDvars](../wiki/TeknoMW3's-Changelog#2800---link) (server), [sec_sv_blocked_dvars, sec_cfg_blocked_dvars](../wiki/TeknoMW3's-Changelog#2804---link) (client) and [HPAllowed](../wiki/TeknoMW3's-Changelog#2804b---farewell-release---link) (client).
+
 ## How can I repair/verify my game files with Steam?
 - Read this: [How to verify my game files with Steam?](../wiki/How-to-verify-my-game-files-with-Steam%3F)
 
