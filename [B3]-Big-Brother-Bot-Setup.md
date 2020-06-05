@@ -16,7 +16,7 @@
 #### Download and install XAMPP:
 - Download XAMPP from [HERE](https://www.apachefriends.org/index.html)
 - Run the XAMPP installer. You need to install only these components of XAMPP: Apache, MySQL, PHP, phpMyAdmin
-- **Important:** Before you run XAMPP, right-click the XAMPP shortcut, go to Properties → Compatibility → Check the box `Run as Administrator` to make sure it’s always running with Administrator privileges, otherwise you might run into errors later
+- **Important:** Before you run XAMPP, right-click the XAMPP shortcut, go to Properties → Compatibility → Check the box `Run as Administrator` ([image](https://i.imgur.com/xaYJsZq.png)) to make sure it’s always running with Administrator privileges, otherwise you might run into errors later
 
 #### Download b3:
 - Download b3 from [HERE](https://github.com/BigBrotherBot/big-brother-bot) and extract the archive
@@ -24,7 +24,7 @@
 
 #### Download and install Pyton 2.7 and required dependencies for b3:
 - Download Python 2.7 from [HERE](https://www.python.org/downloads/release/python-2718/)
-- Run the Python installer. During the installation process, it will ask you what features you want to install. **Important:** Make sure to select `Add python.exe to Path` to install and continue with the installation
+- Run the Python installer. During the installation process, it will ask you what features you want to install. **Important:** Make sure to select `Add python.exe to Path` to install ([image](https://i.imgur.com/QTeJC4J.png)) and continue with the installation
 - Once Python is installed, you need to install the required dependencies for b3. Open the Command Prompt as Administrator and enter the following commands after each other:
 - `python -m pip install --upgrade pip`
 - `pip install pymysql`
@@ -52,6 +52,7 @@ Enter the same rcon-password you set in your server.cfg. Enter the port you defi
 ### 5. Running b3 and getting Super Admin permissions:
 - Once you did all the steps listed above, first run your TeknoMW3 server and then run b3 by going into the b3 directory and double-clicking `b3_run.py`
 - Immediately after running b3, connect to your game server and enter `!iamgod` into the game chat to get Super Admin permissions.
+
 
 
 # Ubuntu Setup
