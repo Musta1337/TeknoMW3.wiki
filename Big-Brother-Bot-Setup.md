@@ -2,46 +2,57 @@
 
 **Requirements:**
 
-* A PC with TeknoMW3 server working.
-* Microsoft Windows.
-* b3 Python Version (To use cod8 Parser).
-* Notepad++(Optional).
+* A working TeknoMW3 Server
+* b3 Python version (to use cod8 parser)
+* Notepad++ (optional, but recommended)
 
-**1. Downloading and Installing Software:**
+**1. TeknoMW3 Server configuration:**
+* Your server needs to be running with these launch parameters: `-enable_rcon -enable_b3 -secure_b3`
+* Set a strong/secure rcon-password in your server.cfg: `seta rcon_password “YourRconPassword”`
+* Set a name for your server log in your server.cfg. This has to be done for each server you are hosting. `seta g_log “ServerName.log”`
+* The port defined as `net_authPort` is the one which b3 will use
 
-* Download and Install Xampp Server(For Mysql database). [Here](https://www.apachefriends.org/index.html)
-* Download Python Version of b3 (Github) and put it in a directory. [Here](https://github.com/BigBrotherBot/big-brother-bot)
-* Download and Install Python2.7. [Here](https://www.python.org/downloads/)
+**2. Downloading and installing required software:**
+* **Download and install XAMPP:**
+* Download XAMPP from [HERE](https://www.apachefriends.org/index.html)
+* Run the XAMPP installer. You only need to install the following components of XAMPP: Apache, MySQL, PHP, phpMyAdmin
+* Important: Before you run XAMPP, right-click the XAMPP shortcut, go to Properties → Compatibility → Check the box `Run as Administrator` to make sure it’s running with Administrator privileges always, otherwise you might run into errors later
 
-**2. Configuration for b3:**
+* **Download b3:**
+* Download b3 from [HERE](https://github.com/BigBrotherBot/big-brother-bot) and extract the archive
+* Download the cod8 parser (cod8.py) from [HERE](https://github.com/miltann/b3-parser-cod8) and copy it to your `big-brother-bot/b3/parsers` directory and replace it. This parser is required to make b3 work with TeknoMW3 servers.
 
-* **Making a database for b3:**
+* **Download and install Pyton 2.7 and required dependencies for b3:**
+* Download Python 2.7 from [HERE](https://www.python.org/downloads/release/python-2718/)
+* Run the Python installer. During the installation process, it will ask you what features you want to install. Important: Make sure to select `Add python.exe to Path` to install and continue with the installation
+* When Python is installed, you need to install the required dependencies for b3. Open the Command Prompt as Administrator and enter the following commands after each other:
+* `python -m pip install --upgrade pip`
+* `pip install pymysql`
+* `pip install python-dateutil`
+* `pip install feedparser`
+* `pip install requests`
 
-Once Xampp Server is running, Open your web browser on the local machine where you are setting up the b3. Go to address `localhost/phpmyadmin` and It should login to phpmyadmin by default, Create a database named `b3_db`. After creating the database, Import the sql tables from your b3 directory that you have installed earlier, the location for this file is default as `big-brother-bot/b3/sql/mysql/b3.sql`. Once you have imported it, Create a user for `b3_db` with all permissions and remember the credentials. You can make the database accessible for localhost only or AnyHost Depending on your needs.
+**3. Setting up a MySQL database for B3:**
+* Run the XAMPP Control Panel as Administrator and start Apache and MySQL
+* Open your Web-Browser and go to the address `localhost/phpmyadmin`, it should login to phpMyAdmin by default which is a graphical user interface to maintain databases
+* In phpMyAdmin, create a new database named `b3_db`, then import the SQL tables from your b3 directory to this newly created database. The location of the SQL tables is `big-brother-bot/b3/sql/mysql/b3.sql`
+* Create a new user for the database `b3_db` with all permissions and remember the credentials. For security reasons only allow access from localhost (can be selected as “Host” when creating a new user)
 
-* **Making b3 configuration file:**
+**4. Configuring B3:**
+* Generate a b3 config [HERE](https://b3configs.reactiongaming.us/) and enter the following settings:
+* Select `Call of Duty: Modern Warfare 2` as game (we will change it later to use the cod8 parser mentioned above)
+* Under `Database Settings`, enter the database information we created in the previous steps
+* Under `Game Server Settings`, following changes are required:
+Enter the same rcon-password you set in your server.cfg. Enter the port you defined as `net_authPort`. Enter the public IP of the host the server is running on. `Punkbuster` has to be set to `off`. Enter the path to your server log, e.g. `C:\TeknoMW3\scripts\ServerName.log` (check “1. TeknoMW3 Server configuration” for more information).
+* Most of the other settings can be kept as they are, but you may want to select which built-in plugins should be used. Highly recommended plugins are: `Advertise` (for server messages) and `IPBan` (to ban players IPs)
+* Also, it’s recommended to enable the option `Preserve Tips` which adds explanations to the settings in the configuration file
+* Save the configuration, download it, rename it to `b3.xml` or `b3.ini` (depending what format you chose) and copy this configuration file to `big-brother-bot/b3/conf`
+* Finally, open the `b3.xml` / `b3.ini` with Notepad++ and change the `parser` to `cod8` (make sure you got the right cod8 parser for TeknoMW3, as explained above)
 
-You have to create a b3 configuration file, which you can create from their config generator on their website [b3 Config](http://b3configs.reactiongaming.us/). Carefully fill all the information and Select `Call of Duty: Modern Warfare 2` as the game (We will change it later when we add cod8 parser), use the Database we have created earlier and write the credential of database user so b3 can access it. Once the Config is generated, Open it with Notepad++ and change the parser to `cod8`. Copy the config file to b3 directory which is by default `big-brother-bot/b3/conf`
+**5. Running b3 and getting Super Admin permissions:**
+* Once you did all the steps listed above, first run your TeknoMW3 server and then run b3 by going into the b3 directory and double-clicking “b3_run.py”
+* Immediately after running b3, connect to your game server and enter “!iamgod” into the chat to get Super Admin permissions.
 
-* **TeknoMW3 Parser:**
-
-You would require TeknoMW3 Parser of b3 to have fully functional b3. The parser can be found [here](https://raw.githubusercontent.com/miltann/b3-parser-cod8/master/cod8.py).
-
-**3. Configuring Python2.7 and Installing required tools to run b3:**
-
-* **Installing dateutil and python-mysql database connector:**
-
-These are required to making b3 fully functional and working properly. To Install these, Open Command Prompt as Administrator and go to Python2.7 Scripts directory, If you have installed Python2.7 at it's default directory, It should be `C:\Python27\Scripts\` Once you have reached there with Command Prompt, Write `easy_install python-dateutil` and `easy_install pymysql`.
-
-**4. Running b3:**
-
-* **Running b3:**
-
-Once the whole setup listed above is done. Run b3 by going to b3 directory and running `b3_run.py` by double clicking it or by directing to b3 directory by Command Prompt and executing `b3_run.py` in command prompt.
-
-* **Getting Permissions:**
-
-Once this is all setup and running, Go to your game server for which you have just setup b3 and type `!iamgod` to get Super Admin permissions.
 
 # Ubuntu Setup
 
