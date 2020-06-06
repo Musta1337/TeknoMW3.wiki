@@ -20,12 +20,12 @@
 
 #### Download B3:
 - Download B3 from [HERE](https://github.com/BigBrotherBot/big-brother-bot) and extract the archive
-- Download the cod8 parser `cod8.py` from [HERE](https://github.com/miltann/b3-parser-cod8) and copy it to `big-brother-bot/b3/parsers` and replace it. This parser is required to make b3 work with TeknoMW3 servers.
+- Download the cod8 parser `cod8.py` from [HERE](https://github.com/miltann/b3-parser-cod8) and copy it to `big-brother-bot/b3/parsers` and replace it. This parser is required to make B3 work with TeknoMW3 servers.
 
 #### Download and install Pyton 2.7 and required dependencies for B3:
 - Download Python 2.7 from [HERE](https://www.python.org/downloads/release/python-2718/)
 - Run the Python installer. During the installation process, it will ask you what features you want to install. **Important:** Make sure to select `Add python.exe to Path` to install ([image](https://i.imgur.com/QTeJC4J.png)) and continue with the installation
-- Once Python is installed, you need to install the required dependencies for b3. Open the Command Prompt as Administrator and enter the following commands after each other:
+- Once Python is installed, you need to install the required dependencies for B3. Open the Command Prompt as Administrator and enter the following commands after each other:
 - `python -m pip install --upgrade pip`
 - `pip install pymysql`
 - `pip install python-dateutil`
@@ -35,7 +35,7 @@
 ### 3. Setting up a MySQL database for B3:
 - Run the XAMPP Control Panel **as Administrator** and start `Apache` and `MySQL`
 - Open your Web-Browser and go to the address `localhost/phpmyadmin`, it should login to phpMyAdmin by default which is a graphical user interface to manage databases
-- In phpMyAdmin, create a new database named `b3_db`, then import the SQL tables from your b3 directory to this newly created database. The location of the SQL tables is `big-brother-bot/b3/sql/mysql/b3.sql`
+- In phpMyAdmin, create a new database named `b3_db`, then import the SQL tables from your B3 directory to this newly created database. The location of the SQL tables is `big-brother-bot/b3/sql/mysql/b3.sql`
 - Create a new user for the database `b3_db` with a strong/secure password, grant this user all permissions and remember the credentials. For security reasons only allow access from localhost, unless needed else (can be selected as “Host” when creating a new user)
 
 ### 4. Configuring B3:
