@@ -15,7 +15,7 @@
 ### 2. Downloading and installing required software:
 #### Download and install XAMPP:
 - Download XAMPP from [HERE](https://www.apachefriends.org/index.html)
-- Run the XAMPP installer. You need to install only these components of XAMPP: Apache, MySQL, PHP, phpMyAdmin
+- Run the XAMPP installer. You need to install only these components of XAMPP: `Apache, MySQL, PHP, phpMyAdmin`
 - **Important:** Before you run XAMPP, right-click the XAMPP shortcut, go to Properties → Compatibility → Check the box `Run as Administrator` ([image](https://i.imgur.com/xaYJsZq.png)) to make sure it’s always running with Administrator privileges, otherwise you might run into errors later
 
 #### Download b3:
@@ -33,7 +33,7 @@
 - `pip install requests`
 
 ### 3. Setting up a MySQL database for B3:
-- Run the XAMPP Control Panel **as Administrator** and start Apache and MySQL
+- Run the XAMPP Control Panel **as Administrator** and start `Apache` and `MySQL`
 - Open your Web-Browser and go to the address `localhost/phpmyadmin`, it should login to phpMyAdmin by default which is a graphical user interface to manage databases
 - In phpMyAdmin, create a new database named `b3_db`, then import the SQL tables from your b3 directory to this newly created database. The location of the SQL tables is `big-brother-bot/b3/sql/mysql/b3.sql`
 - Create a new user for the database `b3_db` with a strong/secure password, grant this user all permissions and remember the credentials. For security reasons only allow access from localhost, unless needed else (can be selected as “Host” when creating a new user)
