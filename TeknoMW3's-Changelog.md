@@ -255,7 +255,7 @@ For example: if (args[“name”].ToLower().Contains(“hax”)) { Utilities.Set
 ## 2.8.0.4b - [Link](https://teknogods.com/?p=1904)
 - “TeknoMW3_Client_Launcher.exe” had a small bug that made it impossible to set FOV other than 90 & a small crash if “dw” folder was missing.
 
-## 2.8.0.4b - Farewell Release - [Link](https://mega.nz/#!YokxVCrB!0nHxk43vgvdeoRMVmgRTkpWE5Y11glK8gB5C0MrIpgQ)
+## 2.8.0.4b - Farewell Release - [Link](../blob/master/TeknoMW3/TeknoMW3-2804b-FR.zip)
 - A new version that will fix a number of critical bugs in the game code (Thanks IW!) will be released ASAP.
 - For now, an RCE HotFix has been applied.
 - New INI option under:

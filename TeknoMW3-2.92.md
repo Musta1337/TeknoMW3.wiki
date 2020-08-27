@@ -48,6 +48,7 @@
 ## Make TeknoMW3 2.92 and TeknoMW3 2.8.0.4 coexist
 <blockquote>
 <p>⚠️<b>Notice</b><br>
+<b>-</b> The best option is that you learn to have <a href="../wiki/Steam-and-TeknoMW3-using-Symbolic-Link">Steam and TeknoMW3 using Symbolic Link</a>.<br>
 <b>-</b> You might want to backup your <b>teknogods.ini</b>, <b>players2\settings_c.zip.iw5</b> and <b>players2\settings_s.zip.iw5</b>.<br>
 &nbsp;&nbsp;<b>*</b> Because both versions use these files.<br>
 <b>-</b> If you have two separate copies (one for 2.92 and one for 2.8.0.4), you shouldn't do anything.<br>

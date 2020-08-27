@@ -49,7 +49,7 @@
   - You have some options about security / avoid certain modifications: [sv_protectedDvars](../wiki/TeknoMW3's-Changelog#2800---link) (server), [sec_sv_blocked_dvars, sec_cfg_blocked_dvars](../wiki/TeknoMW3's-Changelog#2804---link) (client) and [HPAllowed](../wiki/TeknoMW3's-Changelog#2804b---farewell-release---link) (client).
 
 ## How can I repair/verify my game files with Steam?
-- Read this: [How to verify my game files with Steam?](../wiki/How-to-verify-my-game-files-with-Steam%3F)
+- Read this: [How to verify my game files with Steam?](../wiki/How-to-verify-my-game-files-with-Steam)
 
 ## Will TeknoMW3 support Special Operations, Chaos Mode, etc?
 - No, TeknoMW3 has been cancelled.
