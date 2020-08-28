@@ -97,8 +97,10 @@ ECHO [ 2 ] Launch Multiplayer
 ECHO.
 ECHO.
 SET /P VER="What do you want to do? "
+IF NOT %VER%=="" SET VER=%VER:~0,1%
 IF %VER%==1 GOTO SPSO
 IF %VER%==2 GOTO MP
+GOTO Menu
 :: ----------------- Option 1 ------------------
 :SPSO
 CLS
@@ -125,7 +127,7 @@ ECHO ////                WARNING               ////
 ECHO //////////////////////////////////////////////
 ECHO.
 ECHO Starting the Multiplayer
-ECHO You must not close this window
+ECHO You can close this window after launching the Launcher
 ECHO.
 ECHO.
 CD /D "%IW5%"

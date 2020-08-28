@@ -135,7 +135,7 @@ regsvr32.exe MSCOMCTL.OCX
 - [OLD] [Compiling InfinityScript plugins](https://forum.teknogods.com/viewtopic.php?f=59&t=13184)
 
 ## How can I unlock all?
-- You must use the [New TeknoMW3 Client Launcher](../wiki/Frequently-Asked-Questions#where-can-i-download-the-latest-version-of-teknomw3), which incorporates the Unlock All option. Then put it where you have the game (replacing the old TeknoMW3_Client_Launcher.exe), and run it.
+- You must use the [New TeknoMW3 Client Launcher](../wiki/Frequently-Asked-Questions#where-can-i-download-the-latest-version-of-teknomw3), which incorporates the Unlock All option. Then put it where you have the game (replacing the old `TeknoMW3_Client_Launcher.exe`), and run it.
 - Select **Settings**, edit **Unlock all - Level** and **Unlock All - Prestige**, and finally click **Save** to save the Level and Prestige you want to have in the game; now click **Play**.
 - When you are in the game, you must click **PLAY** and wait for him to finish "connecting to online services".
 - Minimize the game, and in the Launcher (which's still open) you must click **Unlock All**.
