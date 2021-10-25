@@ -3,11 +3,8 @@
   - Hey...for now. :P
 
 ## Where can I download the latest version of TeknoMW3?
-- You can use the [New TeknoMW3 Client Launcher](http://updates.teknogods.com/client/TeknoMW3_Client_Launcher.exe) ([Mirror](../blob/master/TeknoMW3/New-TeknoMW3-Client-Launcher.zip)) to always get the latest version.
+- You can use the [New TeknoMW3 Client Launcher](https://github.com/Musta1337/TeknoMW3/raw/master/TeknoMW3/TeknoMW3_Client_Launcher.exe) to always get the latest version.
   - It will download all the TeknoMW3 files (client and server).
-- You can use the [TeknoMW3 - 2.8.0.4b - Farewell Release](../blob/master/TeknoMW3/TeknoMW3-2804b-FR.zip).
-  - All the TeknoMW3 files, in case the Launcher can't download the files due to server problems.
-    - You can add the [TeknoMW3 - 2.8.0.5b](../blob/master/TeknoMW3/TeknoMW3-2805b.zip) (only for servers).
 
 ## Where can I download the Base Game, DLCs, Update 1.4.382 and Update 1.9.446?
 - For the **Base Game**, read this: [Downloading the Base Game](../wiki/Base-Game---DLC#downloading-the-base-game).
