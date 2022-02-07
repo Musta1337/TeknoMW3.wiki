@@ -10,9 +10,9 @@
 ## How to install TeknoMW3
 1. Download and install the **[Base Game](../wiki/Base-Game---DLC)** (download the game in English to avoid any problems).
     - You may need to manually install the **[Visual C++ 2008 Redistributable](https://download.microsoft.com/download/5/D/8/5D8C65CB-C849-4025-8E95-C3966CAFD8AE/vcredist_x86.exe)** (`vcredist_x86.exe`) and **[DirectX](https://www.microsoft.com/en-US/download/details.aspx?id=35)** (`DXSETUP.exe`) from the `Redist` folder.
-2. Go to your game installation directory (`\steamapps\common\Call of Duty Modern Warfare 3`).
+2. Go to your game installation folder (`\steamapps\common\Call of Duty Modern Warfare 3`).
 3. Copy the entire game folder to a different location (example: `C:\Games\TeknoMW3`).
-4. Download the latest **[TeknoMW3 Client Launcher](../wiki/Frequently-Asked-Questions#where-can-i-download-the-latest-version-of-teknomw3)** and place it into your newly created game folder (example: `C:\Games\TeknoMW3`).
+4. Download the latest **[TeknoMW3 Client Launcher](https://github.com/Musta1337/TeknoMW3/raw/master/TeknoMW3/TeknoMW3_Client_Launcher.exe)** and place it into your newly created game folder (example: `C:\Games\TeknoMW3`).
 5. Run **TeknoMW3_Client_Launcher.exe**, wait until it finishes downloading necessary files, then configure your in-game settings (name, fov, fps etc.).
 6. Click **Play** and enjoy the game!
     - If you don't see a button called **SERVER LIST** in-game, read this: [How to enable the server list?](../wiki/How-to-enable-the-server-list)
