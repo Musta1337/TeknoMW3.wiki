@@ -1,5 +1,4 @@
 ## Note
-- Read before you do anything to avoid problems.<br><br>
 - **TeknoMW3 does not support piracy**, this means:
   - We do not provide any game files.
   - We only support original game files from Steam. We will not help you, if you downloaded the game from any other sources than Steam.
