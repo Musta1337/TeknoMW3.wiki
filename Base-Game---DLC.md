@@ -3,20 +3,21 @@
 <p><b>⚠️ Notice</b><br>
 <b>-</b> The game is free on Steam using the <b>Call of Duty: Modern Warfare 3 - Dedicated Server</b>.<br>
 &nbsp;&nbsp;<b>*</b> This downloads all base game files (SP, SO and MP), except for iw5sp.exe and iw5mp.exe!<br>
-<b>-</b> If you bought the game, you can use your original copy.</p>
+<b>-</b> If you bought the game on Steam, you can use <b>Call of Duty: Modern Warfare 3 - Multiplayer</b>.<br>
+<b>-</b> Download the game in English, otherwise you may encounter problems.<br>
+</p>
 </blockquote>
 
 1. Download and install **[Steam](https://store.steampowered.com/)**.
-    - You'll need to create a Steam account.
-2. Open Steam and go to the **LIBRARY** tab.
-3. Click on the magnifier (🔍 Search by Name) and write **Call of Duty: Modern Warfare 3 - Dedicated Server**.
-    - If you bought the game, you can use your _Call of Duty: Modern Warfare 3 - Multiplayer_.
-      - If it doesn't appear, try pressing the <kbd>Windows</kbd> + <kbd>R</kbd> keys and type `steam://install/42750`
-4. You will see that you get **TOOLS** -> **Call of Duty: Modern Warfare 3 - Dedicated Server**. Right click and then click on **Properties...**.
-5. Go to the **LANGUAGE** tab and choose the language you want to have, then click on **CLOSE**.
-    - Maybe not all languages can be downloaded.
-6. Now click on **INSTALL** and that's it, wait for the download to be completed.
+    - You'll need to create a Steam account, if you don't have one yet.
+2. Open Steam, go to the **"LIBRARY"** tab and select **"TOOLS"** from the drop-down menu [(screenshot)]().
+3. Find **"Call of Duty: Modern Warfare 3 - Dedicated Server"** in the list below.
+    - If you bought the game, you can do the same with **"Call of Duty: Modern Warfare 3 - Multiplayer"**.
+4. Right-click it and go to **"Properties..."** [(screenshot)]().
+5. Go to the **"LANGUAGE"** tab and select **"English"**, then click the "close icon" to close the Properties window [(screenshot)]().
+6. Click **"INSTALL"**, then click "Next" and "Finish". Wait until the download is completed.
     - Whether you bought the game or not, you will get some free DLC maps (Erosion, Aground and Terminal).
+7. Go back to [How to install TeknoMW3](../wiki/Client#how-to-install-teknomw3) and continue with the installation instructions (from step 2).
 
 ## Downloading the DLCs
 1. We can't help you, you can [Google](https://www.google.com/) it.
