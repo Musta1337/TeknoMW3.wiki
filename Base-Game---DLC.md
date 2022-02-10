@@ -10,11 +10,11 @@
 
 1. Download and install **[Steam](https://store.steampowered.com/)**.
     - You'll need to create a Steam account, if you don't have one yet.
-2. Open Steam, go to the **"LIBRARY"** tab and select **"TOOLS"** from the drop-down menu [(screenshot)]().
+2. Open Steam, go to the **"LIBRARY"** tab and select **"TOOLS"** from the drop-down menu [(screenshot)](https://i.ibb.co/pL2qJtW/wqh-PYRo-Ssfc-NVk-PQ6-EPD.png).
 3. Find **"Call of Duty: Modern Warfare 3 - Dedicated Server"** in the list below.
     - If you bought the game, you can do the same with **"Call of Duty: Modern Warfare 3 - Multiplayer"**.
-4. Right-click it and go to **"Properties..."** [(screenshot)]().
-5. Go to the **"LANGUAGE"** tab and select **"English"**, then click the "close icon" to close the Properties window [(screenshot)]().
+4. Right-click it and go to **"Properties..."** [(screenshot)](https://i.ibb.co/b5WVt0K/e-ILXFJcs-ZZ9-Lqsm0l-Zlu.png).
+5. Go to the **"LANGUAGE"** tab and select **"English"**, then click the "close icon" to close the Properties window [(screenshot)](https://i.ibb.co/LQfMYNY/iq-YHGk3do-G0hy3-Ku-XQm7.png).
 6. Click **"INSTALL"**, then click "Next" and "Finish". Wait until the download is completed.
     - Whether you bought the game or not, you will get some free DLC maps (Erosion, Aground and Terminal).
 7. Go back to [How to install TeknoMW3](../wiki/Client#how-to-install-teknomw3) and continue with the installation instructions (from step 2).
