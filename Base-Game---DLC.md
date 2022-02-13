@@ -20,15 +20,8 @@
 7. Go back to [How to install TeknoMW3](../wiki/Client#how-to-install-teknomw3) and continue with the installation instructions (from step 2).
 
 ## Downloading the DLCs
-1. We can't help you, you can [Google](https://www.google.com/) it.
-2. I can only tell you, that DLCs are affected by language.
+- This is not necessary, but optional. You only need DLCs, if you want to be able to play on DLC maps.
+1. Download the DLCs from Steam, if you own them. Otherwise, we can't help you, you can [Google](https://www.google.com/) it.
+2. Note that DLCs are affected by language.
     - If you have the game in Spanish and download the DLCs in English, you may find certain errors or they may not work.
       - But it only affects the SP/SO, for the MP it doesn't matter.
-
-## Downloading the Update 1.4.382
-- Read this: [Downloading the Update 1.4.382](../wiki/Update-1.4.382).
-  - Required for the **MP**.
-
-## Downloading the Update 1.9.446
-- The same as 1.4.382, but searching for 1.9.446. :P
-  - Required for the **SP** / **SO**.
