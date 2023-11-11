@@ -27,19 +27,19 @@
 
 ## Installation
 1. Download and install the **[Base Game](../wiki/Base-Game---DLC)**.
-    - You may need to manually install the **[Visual C++ 2008 Redistributable](https://www.microsoft.com/en-US/download/details.aspx?id=29)** (`vcredist_x86.exe`) and **[DirectX](https://www.microsoft.com/en-US/download/details.aspx?id=35)** (`DXSETUP.exe`) from the `Redist` folder.
+    - You may need to manually install the **[Visual C++ 2008 Redistributable](https://download.microsoft.com/download/5/D/8/5D8C65CB-C849-4025-8E95-C3966CAFD8AE/vcredist_x86.exe)** (`vcredist_x86.exe`) and **[DirectX](https://www.microsoft.com/en-US/download/details.aspx?id=35)** (`DXSETUP.exe`) from the `Redist` folder.
 2. Go to where you have the base game installed (`\steamapps\common\Call of Duty Modern Warfare 3`) and copy the entire game folder to a different location.
     - For example: `C:\Games\TeknoMW3-SP`. This is where you will install everything (step 3 onwards).
 3. Copy the `iw5sp.exe` file from **Update 1.9.446** and paste it into your game folder.
     - It's recommended to create a backup of the original file that you are going to replace.
-4. Download **[TeknoMW3 - 2.92](../blob/master/TeknoMW3//2.92/TeknoMW3-292.zip)** and extract the files into your game folder.
+4. Download **[TeknoMW3 - 2.92](https://github.com/Musta1337/TeknoMW3/raw/master/TeknoMW3/2.92/TeknoMW3-292.zip)** and extract the files into your game folder.
 5. Run **TeknoMW3.exe** and continue with the [Configuration](../wiki/TeknoMW3-2.92#configuration).
 
 ## Configuration
 ### As Host
 - **IP Address and Port (MP only)**: In the first field, enter your own **Internal IPv4** (e.g. `192.168.1.100`). In the second field, enter a **Port** that isn't in use (e.g. `27016`).
 - **Settings**: Enter your player name (alphanumeric characters only) and the Field of View (FOV).
-- **Coop**: Click on `Start as host` to open your game. Once inside the game, click on **TeknoGods Coop**. Now the [Client](../wiki/TeknoMW3-2.92#as-client) can start to connect. Configure everything as you like and click `START OP` when you and the Client are ready.
+- **Coop**: Click on `Start as host` to open your game. Once inside the game, click on **TeknoGods Coop**. Now the **Client** can start to connect. Configure everything as you like and click `START OP` when you and the Client are ready.
 
 ### As Client
 - **IP Address and Port (MP only)**: In the first field, enter the **Internal IPv4** (e.g. `192.168.1.100`) **of the Host** in the case of LAN, or the **External IPv4** (e.g. `216.58.202.35`) **of the Host** in the case of Internet (not LAN). In the second field, enter the **Port of the Host** (e.g. `27016`).
