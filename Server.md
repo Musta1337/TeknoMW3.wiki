@@ -2,11 +2,11 @@
 - **TeknoMW3 does not support piracy**, this means:
   - We do not provide any game files.
   - We only support original game files from Steam. We will not help you, if you downloaded the game from any other sources than Steam.
-  - Call of Duty: Modern Warfare 3 - Dedicated Server is **[free on Steam](../wiki/Base-Game---DLC)**.
+  - Call of Duty: Modern Warfare 3 - Dedicated Server is **[free on Steam](../wiki/Base-Game---DLC#downloading-the-base-game)**.
 
 
 ## Requirements
-- An installation of **[Call of Duty: Modern Warfare 3 - Dedicated Server](../wiki/Base-Game---DLC)**.
+- An installation of **[Call of Duty: Modern Warfare 3 - Dedicated Server](../wiki/Base-Game---DLC#downloading-the-base-game)**.
   - If you already have a working, up to date [TeknoMW3 installation](../wiki/Client#note) and it includes the file ``iw5mp_server.exe``, then you can simply make a copy of your TeknoMW3 game folder and use it for your TeknoMW3 server. In this case, you can skip the installation and start from step 7. However, if errors occur when running the server, start with step 1.
   - Optional: [DLC maps](https://store.steampowered.com/dlc/115300/).
 - If you want to host a public server, it's recommended to host your server(s) on a [VPS](https://en.wikipedia.org/wiki/Virtual_private_server) or [Dedicated Server](https://en.wikipedia.org/wiki/Dedicated_server), however, it also works on a PC. For a LAN server, a PC is absolutely sufficient.
@@ -14,7 +14,7 @@
 
 
 ## Installation
-1. Download and install **[Call of Duty: Modern Warfare 3 - Dedicated Server](../wiki/Base-Game---DLC)** from Steam (download the files in English to avoid any issues).
+1. Download and install **[Call of Duty: Modern Warfare 3 - Dedicated Server](../wiki/Base-Game---DLC#downloading-the-base-game)** from Steam (download the files in English to avoid any issues).
 2. Go to your Steam games installation directory (`\steamapps\common\Call of Duty Modern Warfare 3`).
 3. Copy the entire game folder to a different location (for example: `C:\Games\TeknoMW3-Server`).
 4. Download the **[TeknoMW3 Client Launcher](https://github.com/Musta1337/TeknoMW3/raw/master/TeknoMW3/TeknoMW3_Client_Launcher.exe)** and put it into your newly created game server folder (for example: `C:\Games\TeknoMW3-Server`).
