@@ -1,9 +1,5 @@
-## When will the new version of TeknoMW3 be released?
-- Never, TeknoMW3 has been canceled.
-  - Hey...for now. :P
-
 ## Where can I download the latest version of TeknoMW3?
-- You can use the [New TeknoMW3 Client Launcher](https://github.com/Musta1337/TeknoMW3/raw/master/TeknoMW3/TeknoMW3_Client_Launcher.exe) to always get the latest version.
+- You can use the [TeknoMW3 Client Launcher](https://github.com/Musta1337/TeknoMW3/raw/master/TeknoMW3/TeknoMW3_Client_Launcher.exe) to always get the latest version.
   - It will download all the TeknoMW3 files (client and server).
 
 ## Where can I download the Base Game, DLCs, Update 1.4.382 and Update 1.9.446?
@@ -12,18 +8,12 @@
 - For the **Update 1.4.382**, read this: [Downloading the Update 1.4.382](../wiki/Update-1.4.382).
 - For the **Update 1.9.446**: the same as 1.4.382, but searching for 1.9.446.
 
-## Why can't you host or share files from the Base Game, Update 1.4.382, etc?
-- Because it could constitute copyright infringement and allow Activision to persecute us for criminal acts (and most likely shut us down).
-  - This's exactly what happened with the FourDeltaOne (4D1) project, which made game files available to everyone.
-
 ## Can I have the Steam game and TeknoMW3 in the same folder?
-- No, since TeknoMW3 needs the [Update 1.4.382](../wiki/Update-1.4.382).
-  - But you can try this: [Steam and TeknoMW3 using Symbolic Link](../wiki/Steam-and-TeknoMW3-using-Symbolic-Link).
+- No, use separate folders for Steam MW3 and TeknoMW3.
 
 ## Can I get VAC or Game Ban for using TeknoMW3?
-- No, since they use different servers.
-  - I'm not sure if modifying/replacing the files, Steam will allow you to start the game and this could cause problems.
-    - This is why you are told (in the installation guide) to copy the game elsewhere, or to try this: [Steam and TeknoMW3 using Symbolic Link](../wiki/Steam-and-TeknoMW3-using-Symbolic-Link).
+- No, because they use different servers.
+  - But you should use separate folders for Steam MW3 and TeknoMW3 to ensure both work without any issues.
 
 ## What's all that about RCE? Is my PC in danger while playing on TeknoMW3?
 - **What is RCE?**
@@ -48,18 +38,12 @@
 ## How can I repair/verify my game files with Steam?
 - Read this: [How to verify my game files with Steam?](../wiki/How-to-verify-my-game-files-with-Steam)
 
-## Will TeknoMW3 support Special Operations, Chaos Mode, etc?
-- No, TeknoMW3 has been cancelled.
-  - Hey...for now. :P
-    - You can use [TeknoMW3 2.92](../wiki/TeknoMW3-2.92) in the meantime.
+## Does TeknoMW3 support Special Operations, Chaos Mode, etc?
+- You can use [TeknoMW3 2.92](../wiki/TeknoMW3-2.92) (it works, but it's not supported anymore).
 
-# How do I create my Dedicated Server?
+# How do I setup a Server on TeknoMW3?
 - [How to install TeknoMW3 Server (Windows)](../wiki/Server)
 - [How to install TeknoMW3 Server (Ubuntu)](../wiki/Server-Ubuntu)
-
-## My administrator privileges disappear. Do I have to add someone as admin every day or what?
-- Some scripts identify you by your IP/HWID, which could change after rebooting your Router or PC.
-  - There's not much you can do about it, I'm sorry (you should contact the script creator and ask him for help).
 
 ## I have been banned from the X server. What is your website?
 - The users of the TeknoMW3 Discord and Forum, especially Staff and Admins, are not affiliated with or responsible for any servers in the game.
@@ -132,22 +116,8 @@ regsvr32.exe MSCOMCTL.OCX
 - [OLD] [Compiling InfinityScript plugins](https://forum.teknogods.com/viewtopic.php?f=59&t=13184)
 
 ## How can I unlock all?
-- You must use the [New TeknoMW3 Client Launcher](../wiki/Frequently-Asked-Questions#where-can-i-download-the-latest-version-of-teknomw3), which incorporates the Unlock All option. Then put it where you have the game (replacing the old `TeknoMW3_Client_Launcher.exe`), and run it.
-- Select **Settings**, edit **Unlock all - Level** and **Unlock All - Prestige**, and finally click **Save** to save the Level and Prestige you want to have in the game; now click **Play**.
-- When you are in the game, you must click **PLAY** and wait for him to finish "connecting to online services".
-- Minimize the game, and in the Launcher (which's still open) you must click **Unlock All**.
+- Use the [TeknoMW3 Client Launcher](https://github.com/Musta1337/TeknoMW3/raw/master/TeknoMW3/TeknoMW3_Client_Launcher.exe), which incorporates the Unlock All option. Put it into your TeknoMW3 game folder and run it, click on `Play` to start the game, then minimize the game, then click on `Unlock Stats` in the Launcher and unlock your stats.
 - Now you can go back to the game to edit your classes, title, emblem, etc.
-
-<blockquote>
-<p><b>⚠️ Notice</b><br>
-For now this option is <b>bugged</b>, and although everything is unlocked...there're two things that aren't done instantly:<br>
-<b>- Title / Emblem</b><br>
-<b>- Weapon Level</b><br>
-<br>
-<b>The first one</b> sis solved easy, you enter <b>Prestige Shop</b> and buy <b>Regular package</b>, <b>Hardened package</b> and <b>Veteran package</b>.<br>
-<b>The second</b> is more tedious, since the weapon you appear with when you play will automatically have its maximum level.<br>
-<b>*</b> For example: MP7 and MP9 -> Join a game -> Select MP7 and MP9 class -> Spawn -> Ready, I already have MP7 and MP9 with their highest level.</p>
-</blockquote>
 
 ## How do I unlock the Marine and Winter camouflages?
 1. Download and extract the [BTF-Elite-Trainer.zip](../blob/master/Resources/Tools/BTF-Elite-Trainer.zip).
@@ -202,17 +172,14 @@ For now this option is <b>bugged</b>, and although everything is unlocked...ther
 [Settings]
 Name=
 ID=
-FOV=90
-HPAllowed=true
 Clantag=
 Title=
 ClanTile=
 ClanEmblem=
-Maxfps=91
+HPAllowed=true
 [Network]
 NetworkInterface=255
 NetworkInterfaceList=[0 = 192.168.1.100; 1 = 5.245.99.104; 255 (default) = ANY IP]
-GlobalBans=false
 On‌lineMode=true
 #ExternalIP=203.279.200.211
 #MasterServer=mw3master.teknogods.com:27017
@@ -221,16 +188,13 @@ On‌lineMode=true
 # The NUMBER SIGN / HASHTAG / "#" indicates that this line is a comment and will not be read (therefore, if you don't remove this symbol at the start of "ExternalIP", it will not take the IP you put).
 # Name = The name you want to have in the game (15 characters maximum).
 # ID = Your unique ID that is generated automatically (8 characters, alphanumeric).
-# FOV = The Field of View you want to have in the game (65-90).
-# HPAllowed = Enable or Disable the Optional Patches.
 # Clantag = The Clan Tag you want to have in the game (4 characters maximum).
 # Title = The text that you want to have in your Title in the game (25 characters maximum).
 # ClanTile = The Title you want to have in the game (0-511).
 # ClanEmblem = The Emblem that you want to have in the game (0-350).
-# Maxfps = Limit of FPS you want to have in the game (46-500) - I recommend you enter the result of 1000/X (1000/4 = 250 FPS, for example).
-# NetworkInterface = Use the Internal IPv4 defined in "NetworkInterfaceList".
+# HPAllowed = Enable or Disable the Optional Patches.
+# NetworkInterface = Use the Internal IPv4 defined in "NetworkInterfaceList". Default is 255 (listen on any interface). Keep this to 255, unless you have a good reason to change it.
 # NetworkInterfaceList = All the Internal IPv4 that has detected in your PC (in MY case: "0" corresponds to Ethernet - "1" corresponds to Hamachi - "255" will take any IP, most likely the one with the lowest Metric).
-# GlobalBans = "false" disables the Global Ban List - "true" enables the Global Ban List.
 # On‌lineMode = "false" your server will not appear on the Master Server - "true" your server will appear on the Master Server.
 # ExternalIP = If modifying the two previous commands doesn't resolve that your server isn't taking its External IP properly, you can define it here.
 # MasterServer = Master Server IP:Port (don't touch, don't uncomment, NOTHING) . _  .
