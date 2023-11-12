@@ -80,7 +80,7 @@ seta m_yaw "0.022"
 
 ## My Server does not show in the Server List
 - Your server is most likely behind a NAT. This means that the packets sent to your IP are delivered to your home router and then discarded because nothing is listening on the port the packet is directed to. To fix this, you will need to [forward your router's ports](https://www.pcworld.com/article/244314/how_to_forward_ports_on_your_router.html).
-- Another cause could be an improperly configured firewall; you can try disabling Windows Firewall to see if this is the reason. Please remember that permanently disabling it is a bad idea; you should add an appropriate exception `iw5mp_server.exe`.
+- Another cause could be an improperly configured firewall; you can try disabling Windows Firewall to see if this is the reason. Please remember that permanently disabling it is a bad idea; you should add an appropriate exception for `iw5mp_server.exe` in the Firewall.
 - Lastly, make sure that you're using the most recent version of TeknoMW3. Please note that if no servers at all can be seen in the browser, it's most likely a problem with the TeknoMW3's Master Server, not your dedicated server or network configuration.
 
 ## My server is crashed when I kick a player
