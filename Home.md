@@ -8,8 +8,8 @@ TeknoMW3 offers:
 - Easy to install
 
 ## TeknoMW3 Installation Guide
-- [How to install TeknoMW3 Client (Windows)](../wiki/Client)
-- [How to install TeknoMW3 Server (Windows)](../wiki/Server)
+- [How to install TeknoMW3 Client (Windows)](../wiki/Client#note)
+- [How to install TeknoMW3 Server (Windows)](../wiki/Server#note)
 - [How to install TeknoMW3 Server (Ubuntu)](../wiki/Server-Ubuntu)
 
 ## Ask for help
