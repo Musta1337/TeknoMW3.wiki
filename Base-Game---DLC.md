@@ -17,7 +17,7 @@
 5. Go to the **"LANGUAGE"** tab and select **"English"**, then click the "close icon" to close the Properties window [(screenshot)](https://i.imgur.com/HQ9kFG7.png).
 6. Click **"INSTALL"**, then click "Next" and "Finish". Wait until the download is completed.
     - Whether you bought the game or not, you will get some free DLC maps (Erosion, Aground and Terminal).
-7. Go back to [How to install TeknoMW3 Client](../wiki/Client#how-to-install-teknomw3) or [How to install TeknoMW3 Server](https://github.com/Musta1337/TeknoMW3/wiki/Server) and continue with the installation instructions (from step 2).
+7. Go back to [How to play TeknoMW3](../wiki/Client#how-to-install-teknomw3) or [How to setup a TeknoMW3 Server](https://github.com/Musta1337/TeknoMW3/wiki/Server) and continue with the installation instructions (from step 2).
 
 ## Downloading the DLCs
 - This is not necessary, but optional. You only need DLCs, if you want to be able to play on DLC maps.
