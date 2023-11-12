@@ -1,131 +1,238 @@
+## Note
+- **TeknoMW3 does not support piracy**, this means:
+  - We do not provide any game files.
+  - We only support original game files from Steam. We will not help you, if you downloaded the game from any other sources than Steam.
+  - Call of Duty: Modern Warfare 3 - Dedicated Server is **[free on Steam](../wiki/Base-Game---DLC)**.
+
+
 ## Requirements
-- **Read before you do, so you don't make errors.**
-- Internet connection (not required for a physical LAN).
-- A copy of the **[Call of Duty: Modern Warfare 3](../wiki/Base-Game---DLC)**.
-  - DLCs aren't obligatory, unless you want to play something from a DLC.
-- The `iw5mp_server.exe` file from **[Update 1.4.382](../wiki/Update-1.4.382)**.
-- Allow `TeknoMW3_Server_Launcher.exe` and `iw5mp_server.exe` in **Windows Firewall** (and any other Firewall you've in use).
-- Open the necessary ports in your Router.
-  - You will have to find out how to do it, something like `Linksys E900 open ports` on Google (where `Linksys E900` would be the name of your Router). But here's a [Possible guide](https://www.pcworld.com/article/244314/how-to-forward-ports-on-your-router.html) (and [another possible guide](https://portforward.com/help/call-of-duty-modern-warfare-3/)).
+- An installation of **[Call of Duty: Modern Warfare 3 - Dedicated Server](../wiki/Base-Game---DLC)**.
+  - If you already have a working, up to date [TeknoMW3 installation](../wiki/Client#note) and it includes the file ``iw5mp_server.exe``, then you can simply make a copy of your TeknoMW3 game folder and use it for your TeknoMW3 server. In this case, you can skip the installation and start from step 7. However, if errors occur when running the server, start with step 1.
+  - Optional: [DLC maps](https://store.steampowered.com/dlc/115300/).
+- If you want to host a public server, it's recommended to host your server(s) on a [VPS](https://en.wikipedia.org/wiki/Virtual_private_server) or [Dedicated Server](https://en.wikipedia.org/wiki/Dedicated_server), however, it also works on a PC. For a LAN server, a PC is absolutely sufficient.
+- [Open the server ports](../wiki/Server#port-forwarding).
 
-### Note
-- **TeknoMW3** doesn't support **piracy**, this means:
-  - We can' t give you game files (like [Update 1.4.382](../wiki/Update-1.4.382)).
-  - We won't help you if you've used a pirate copy (the game is [free on Steam](../wiki/Base-Game---DLC). Why do you need to use _[Lowlife repackers profiting of other peoples work].ru?_)
-- You must open the port you use with the command `net_port` (default: 27016) to allow players to connect to your server.
-- You must open the port you use with the command `net_masterServerPort` (default: 27017) to allow your server to appear in the list of servers.
-- TeknoMW3 isn't officially compatible with **Linux**, but you can Hex-Edit the `iw5mp_server.exe` to use the `TeknoMW3S.dll` instead of `steam_api.dll` (they almost always save it with the name `iw5mp_server_wine.exe`, and this is to **NOT** have to use the **TeknoMW3_Server_Launcher.exe**).
-  - You can read **[this guide for Ubuntu](../wiki/Server-Ubuntu)**.
 
-## Installation Process
-1. Download and install the **[Base Game](../wiki/Base-Game---DLC)**.
-2. Go to where you have the base game (`\steamapps\common\Call of Duty Modern Warfare 3`) and copy the entire folder. Then paste it somewhere else.
-    - A simple path, like: `C:\Games\CoD MW 3` This is where you'll install everything (step 3 onwards).
-3. Copy the `iw5mp_server.exe` file from **[Update 1.4.382](../wiki/Update-1.4.382)**, and paste it in your game folder.
-    - I recommend you to make a backup of the original file you're going to edit/replace.
-4. Download the **[TeknoMW3 (v2.8.0.5b)](../wiki/Frequently-Asked-Questions#where-can-i-download-the-latest-version-of-teknomw3)** and paste it in your game folder.
-5. Delete your `admin` and `players2` folder, then download and extract the [TeknoMW3-Dedicated-Server-CFG.zip](../blob/master/Server/TeknoMW3-Dedicated-Server-CFG.zip) in your game folder.
-    - Remember that you can create your own `.dsr` inside the game: [Setting up a DSR in the game](https://gfycat.com/obviousraredrake)
-6. Configure everything as you like, run `Start-Dedicated-Server.bat` and enjoy!
+## Installation
+1. Download and install **[Call of Duty: Modern Warfare 3 - Dedicated Server](../wiki/Base-Game---DLC)** from Steam (download the files in English to avoid any issues).
+2. Go to your Steam games installation directory (`\steamapps\common\Call of Duty Modern Warfare 3`).
+3. Copy the entire game folder to a different location (for example: `C:\Games\TeknoMW3-Server`).
+4. Download the **[TeknoMW3 Client Launcher](https://github.com/Musta1337/TeknoMW3/raw/master/TeknoMW3/TeknoMW3_Client_Launcher.exe)** and put it into your newly created game server folder (for example: `C:\Games\TeknoMW3-Server`).
+5. Run `TeknoMW3_Client_Launcher.exe` and wait until it finishes downloading necessary TeknoMW3 files.
+6. Go to the `patches` folder and run `patch.exe`.
+7. Download and extract **[TeknoMW3-Dedicated-Server-CFG.zip](https://github.com/Musta1337/TeknoMW3/raw/master/Server/TeknoMW3-Dedicated-Server-CFG.zip)** into your game server directory.
+8. Run `Start-Dedicated-Server.bat` to start your server.
+
+
+## Configuration
+- Open the file `Start-Dedicated-Server.bat` with a text editor to change the server ports, launch parameters or other options.
+- The server configuration files are inside the `admin` folder. Open these files in a text editor to change any settings.
+
+- There are 3 types of configuration files:
+  - `CFG` (.cfg): "Config", basic server settings
+  - `DSPL` (.dspl): "Dedicated Server Playlist", the map rotation
+  - `DSR` (.dsr): "Dedicated Server Recipe", match related settings
+
+- Inside the `CFG` (e.g. Server.cfg), the variable `sv_maprotation` specifies which `DSPL` will be loaded by the server. For example, `seta sv_maprotation "Default"` will load the map rotation specified in the `Default.dspl` file.
+- The `DSPL` (e.g. Default.dspl) specifies which map and `DSR` will be loaded. For example, `"mp_dome, TDM-Core, 1"` will load the map "Dome" with match settings specified in the `TDM-Core.dsr` file.
+
+- You can edit the .cfg, .dspl and .dsr files with a text editor to change server and match related settings. The Comments in these files will help you to better understand the options.
+- You can also create your own `DSR` inside the game and save it to disk: [Create a DSR in the game](https://gfycat.com/obviousraredrake)
+
+- If you need help with your server configuration, feel free to join the [TeknoMW3 Discord](https://discord.com/invite/7Wxn85M) and ask for support.
+
+
+## Port Forwarding
+<blockquote>
+<p>
+<b>-</b> You must forward the server's ports so that it is accessible to players outside your network.<br>
+<b>-</b> For LAN servers, port forwarding is not required. However, you must still allow 'iw5mp_server.exe' through the Firewall.<br>
+<b>-</b> On a VPS, it's usually not necessary to forward ports, but you must still allow 'iw5mp_server.exe' through the Firewall or open the ports through the Firewall. Note, some VPS hosting providers have a user interface where you have to open the ports.<br>
+<b>-</b> If you are hosting the server on your PC, use Google or another search engine to find out how to forward ports on your router.<br>
+</p>
+</blockquote>
+
+- Forward the port `net_masterServerPort` (default: 27017) for UDP & TCP to make your server appear in the Internet server list (not required for LAN servers).
+- Forward the port `net_port` (default: 27016) for UDP & TCP to allow players to connect to your server from the Internet (not required for LAN servers).
+- You must allow `iw5mp_server.exe` through the Windows Firewall (and any other Firewall you have installed).
+- If you have problems making your server accessible to other players, feel free to join the [TeknoMW3 Discord](https://discord.com/invite/7Wxn85M) and ask for support.
+
 
 ## Launch Parameters
-There are several parameters that you can use with Server. The Parameters are as listed below:
+There are several command line parameters that you can use with the Server:
 
-| Parameters | Description | Default |
-| --- | --- | --- |
-| -enable_b3 | Enables B3 | Disabled |
-| -secure_b3 | Adds security for B3 | Disabled |
-| -enable_rcon | Enable Server Rcon (required for B3) | Disabled |
-| -no_integrity | Skips SHA-256 Map checks | Disabled |
+| Parameter | Description | Default |
+| ----------- | ---------- | ------- |
+| -enable_rcon | Enables Rcon (required for B3 & IW4MAdmin, or Rcon access via in-game console) | Disabled |
+| -enable_b3 | Enables support for B3 & IW4MAdmin | Disabled |
+| -secure_b3 | Adds security for B3 & IW4MAdmin | Disabled |
+| -no_integrity | Skips SHA-256 map checks | Disabled |
 | -enable_slow_motion | Slow Motion Killcam | Disabled |
-| +set dedicated | Server Visibility ("1" = Dedicated LAN Server \| "2" = Dedicated Internet Server) | "1" |
+| +set dedicated | Server Visibility (1 = LAN, 2 = Internet) | 2 |
 | +set net_ip | Internal IPv4 that the server will use | "localhost" |
-| +set net_port | Secure Game Port | "27016" |
-| +set net_masterServerPort | Master Server (server browser) Port | "27017" |
-| +set net_queryPort | Open Game Port (Visible server game port) | "27015" |
-| +set net_authPort | Authentication Port (used for B3 as well) | "8766" |
-| +set sv_config | Specify the Server Configuration file | "server.cfg" |
-| +start_map_rotate | Start the rotation, and, therefore, the server. | Disabled |
+| +set net_port | Game Port | 27016 |
+| +set net_masterServerPort | Master Server (Server Browser) Port | 27017 |
+| +set net_queryPort | Query Port | 27015 |
+| +set net_authPort | Authentication Port (used for B3 & IW4MAdmin) | 8766 |
+| +set sv_config | Specifies the Server Configuration file | "server.cfg" |
+| +start_map_rotate | Starts the map rotation and, therefore, the server | Disabled |
+
 
 ## Basic Commands
+Here are some basic commands which can be used via the Server Console:
+
 ```c
-// Start the rotation, and, therefore, the server.
+// Start the map rotation and, therefore, the server.
 start_map_rotate
 
-
-// Shows the list of players and other server data
-status
-
-
-// Kick a player by his Client Number
-// Example without reason: dropclient 1
-// Example with reason: dropclient 1 "Reason"
-dropclient
-kickclient
-
-
-// Kick a player by his Name
-// Example without reason: drop "Name"
-// Example with reason: drop "Name" "Reason"
-drop
-kick
-
-
-// Ban a player by his Client Number
-// Example without reason: banclient 1
-// Example with reason: banclient 1 "Reason"
-banclient
-
-
-// Ban a player by his Name
-// Example without reason: ban "Name"
-// Example with reason: ban "Name" "Reason"
-ban
-
-
-// Removing a player's temporary/permanent ban
-// Tip: type unban in the server console to find out how to use this command
-unban
-
-
-// Shuts down the server
-killserver
-
+// Load the next map of the rotation (the map rotation is specified by 'sv_maprotation' in the server.cfg).
+map_rotate
 
 // Switch to a specific map
 // Example to Dome: map mp_dome
 map
 
-
-// Restart the Current Map
+// Restart the current map
 map_restart
 
-
-// Restart the Current Map, but without reloading it
+// Restart the current map, but without reloading it
 fast_restart
 
+// Shows the list of players and other server data
+status
 
-// Closes the server
-quit
+// Kick a player by their Client Number
+// Example without reason: dropclient 1
+// Example with reason: dropclient 1 "Reason"
+dropclient
+kickclient
 
+// Kick a player by their Name
+// Example without reason: drop "Name"
+// Example with reason: drop "Name" "Reason"
+drop
+kick
 
-// Shows detailed information about a player
-// Example: dumpuser "Name"
-dumpuser
+// Temporarily ban a player by their Client Number
+// Example without reason: tempBanClient 1
+// Example with reason: tempBanClient 1 "Reason"
+tempBanClient
 
+// Temporarily ban a player by their Name
+// Example without reason: tempBan "Name"
+// Example with reason: tempBan "Name" "Reason"
+tempBan
+
+// Permanently ban a player by their Client Number
+// Example without reason: banclient 1
+// Example with reason: banclient 1 "Reason"
+banclient
+
+// Permanently ban a player by their Name
+// Example without reason: ban "Name"
+// Example with reason: ban "Name" "Reason"
+ban
+
+// Remove a player's temporary/permanent ban
+// Tip: type unban in the server console to find out how to use this command
+unban
+
+// Set variables (DVAR's)
+// set <variable> <value>
+set
 
 // Loads an InfinityScript found in the "scripts" folder. It will take effect when you change the map!
 // Example: loadScript "MyPlugin.dll"
 loadScript
 
-
 // Unload an InfinityScript that has been previously loaded. It will take effect when you change the map!
 // Example: unloadScript "MyPlugin.dll"
 unloadScript
+
+// Shuts down the server
+killserver
+
+// Closes the server
+quit
 ```
 
+
+## Commands via In-Game Console
+The following commands can also be used via the In-Game Console to manage your server while you are playing on it. The use of commands via In-Game Console requires Rcon to be enabled on your server ('-enable_rcon' parameter) and an Rcon password to be set ('rcon_password' in the server.cfg).<br>
+The In-Game Console can be opened using the tilde key (~) or grave key (`) on your keyboard.
+
+```c
+// Login to Rcon
+// You must first login with your Rcon password to be able to use other server commands via In-Game Console
+// Usage: login "YourRconPassword"
+login
+
+// Logout of Rcon
+logout
+
+// Load the next map of the rotation (the map rotation is specified by 'sv_maprotation' in the server.cfg).
+map_rotate
+
+// Switch to a specific map
+// Example to Dome: map mp_dome
+map
+
+// Restart the current map
+map_restart
+
+// Restart the current map, but without reloading it
+fast_restart
+
+// Shows the list of players and other server data
+status
+
+// Kick a player by their Client Number
+// Example without reason: dropclient 1
+// Example with reason: dropclient 1 "Reason"
+dropClient
+kickClient
+
+// Kick a player by their Name
+// Example without reason: drop "Name"
+// Example with reason: drop "Name" "Reason"
+drop
+kick
+
+// Temporarily ban a player by their Client Number
+// Example without reason: tempBanClient 1
+// Example with reason: tempBanClient 1 "Reason"
+tempBanClient
+
+// Temporarily ban a player by their Name
+// Example without reason: tempBan "Name"
+// Example with reason: tempBan "Name" "Reason"
+tempBan
+
+// Permanently ban a player by their Client Number
+// Example without reason: banclient 1
+// Example with reason: banclient 1 "Reason"
+banClient
+
+// Permanently ban a player by their Name
+// Example without reason: ban "Name"
+// Example with reason: ban "Name" "Reason"
+ban
+
+// Remove a player's temporary/permanent ban
+// Tip: type unban in the server console to find out how to use this command
+unban
+
+// Set variables (DVAR's)
+// set <variable> <value>
+set
+
+// Shut down the server
+killserver
+```
+
+
 ## Colors
-You can put your name, clantag, server name, etc. in one of the 12 possible colors.
+You can enter your server name in one of the 12 possible colors.
 - `^1` - Red
 - `^2` - Green
 - `^3` - Yellow
@@ -138,3 +245,4 @@ You can put your name, clantag, server name, etc. in one of the 12 possible colo
 - `^0` - Black
 - `^;` - Yale Blue
 - `^:` - Orange
+
