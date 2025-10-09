@@ -52,8 +52,8 @@
 </p>
 </blockquote>
 
-- Forward the port `net_masterServerPort` (default: 27017) for UDP & TCP to make your server appear in the Internet server list (not required for LAN servers).
-- Forward the port `net_port` (default: 27016) for UDP & TCP to allow players to connect to your server from the Internet (not required for LAN servers).
+- Forward the port `net_masterServerPort` (default: 27018) for UDP to make your server appear in the Internet server list (not required for LAN servers).
+- Forward the port `net_port` (default: 27017) for UDP to allow players to connect to your server from the Internet (not required for LAN servers).
 - You must allow `iw5mp_server.exe` through the Windows Firewall (and any other Firewall you have installed).
 - If you have problems making your server accessible to other players, feel free to join the [TeknoMW3 Discord](https://discord.com/invite/7Wxn85M) and ask for support.
 
@@ -70,9 +70,9 @@ There are several command line parameters that you can use with the Server:
 | -enable_slow_motion | Slow Motion Killcam | Disabled |
 | +set dedicated | Server Visibility (1 = LAN, 2 = Internet) | 2 |
 | +set net_ip | Internal IPv4 that the server will use | "localhost" |
-| +set net_port | Game Port | 27016 |
-| +set net_masterServerPort | Master Server (Server Browser) Port | 27017 |
-| +set net_queryPort | Query Port | 27015 |
+| +set net_port | Game Port | 27017 |
+| +set net_masterServerPort | Master Server (Server Browser) Port | 27018 |
+| +set net_queryPort | Query Port | 27019 |
 | +set net_authPort | Authentication Port (used for B3 & IW4MAdmin) | 8766 |
 | +set sv_config | Specifies the Server Configuration file | "server.cfg" |
 | +start_map_rotate | Starts the map rotation and, therefore, the server | Disabled |
