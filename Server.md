@@ -15,7 +15,7 @@
 
 ## Installation
 1. Download and install **[Call of Duty: Modern Warfare 3 - Dedicated Server](../wiki/Base-Game---DLC#downloading-the-base-game)** from Steam (download the files in English to avoid any issues).
-2. Go to your Steam games installation directory (`\steamapps\common\Call of Duty Modern Warfare 3`).
+2. Go to your Steam games installation directory (`...\steamapps\common\Call of Duty Modern Warfare 3`).
 3. Copy the entire game folder to a different location (for example: `C:\Games\TeknoMW3-Server`).
 4. Download the **[TeknoMW3 Client Launcher](https://github.com/Musta1337/TeknoMW3/raw/master/TeknoMW3/TeknoMW3_Client_Launcher.exe)** and put it into your newly created game server folder (for example: `C:\Games\TeknoMW3-Server`).
 5. Run `TeknoMW3_Client_Launcher.exe` and wait until it finishes downloading necessary TeknoMW3 files.
