@@ -11,7 +11,7 @@
     - You may need to manually install the `vcredist_x86.exe` and `DXSETUP.exe` from the `Redist` folder.
 2. Go to your game installation folder (`...\steamapps\common\Call of Duty Modern Warfare 3`).
 3. Copy the entire game folder to a different location (for example: `C:\Games\TeknoMW3`).
-4. Download the **[TeknoMW3 Client Launcher](https://github.com/Musta1337/TeknoMW3/raw/master/TeknoMW3/TeknoMW3_Client_Launcher.exe)** and place it into your newly created game folder (for example: `C:\Games\TeknoMW3`).
+4. Download the **[TeknoMW3 Client Launcher](https://github.com/Musta1337/TeknoMW3/raw/master/TeknoMW3/TeknoMW3_Client_Launcher.exe)** and put it into your newly created game folder (for example: `C:\Games\TeknoMW3`).
 5. Run `TeknoMW3_Client_Launcher.exe`, wait until it finishes downloading necessary files, then configure your in-game settings (name, fov, fps etc.).
 6. Click **Play** and enjoy the game!
 7. Feel free to join the **[TeknoMW3 Discord](https://discord.com/invite/7Wxn85M)** for support and news (ask for help there, if you have any problems).
