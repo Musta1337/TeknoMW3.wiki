@@ -25,21 +25,12 @@
 - **What if a new RCE exploit is discovered?**
   - If a new exploit is discovered, the development team will take action as soon as possible.
     - If you are ever at risk, the TeknoMW3 staff will advise the community on the appropriate action to take until a patch is published.
-- **Anything else I need to know?**
-  - As a **Client**, the only bad thing that can happen to you is:
-    - You're playing a match and a funny guy crashes your game.
-    - You join a server and it modifies your CFG (FOV, FilmTweaks, etc.).
-  - As a **Server**, the only bad thing that can happen to you is:
-    - A funny guy crashes your server.
-- **Any more?**
-  - Listen to the message from **LASTEST NEWS**: Wait for [this message](https://i.imgur.com/bVYEcXu.png) to appear before you do anything.
-  - You have some options about security / avoid certain modifications: [sv_protectedDvars](../wiki/TeknoMW3's-Changelog#2800---link) (server), [sec_sv_blocked_dvars, sec_cfg_blocked_dvars](../wiki/TeknoMW3's-Changelog#2804---link) (client) and [HPAllowed](../wiki/TeknoMW3's-Changelog#2804b---farewell-release---link) (client).
 
 ## How can I repair/verify my game files with Steam?
 - Read this: [How to verify my game files with Steam?](../wiki/How-to-verify-my-game-files-with-Steam)
 
 ## Does TeknoMW3 support Special Operations, Chaos Mode, etc?
-- You can use [TeknoMW3 2.92](../wiki/TeknoMW3-2.92) (it works, but it's not supported anymore).
+- You can use [TeknoMW3 2.92](../wiki/TeknoMW3-2.92)
 
 # How do I setup a Server on TeknoMW3?
 - [How to install TeknoMW3 Server (Windows)](../wiki/Server)
@@ -52,22 +43,7 @@
 
 ## How can I find the DEMO? I need it to appeal a ban!
 - First of all, remember to have **ACTIVATED** that option. Open the game, go to **Options** and in **Video** you get **Theater Recording**...this should be in **Enabled** ([Image](https://images2.imgbox.com/4b/00/QxDpu7f0_o.png)).
-  - Once you have that, every time you play the game the demo starts to be recorded (if you quit with <kbd>Alt</kbd> + <kbd>F4</kbd> or things like that, the demo probably won't be saved).
-1. Download the **[Demo-Info.zip](../blob/master/Resources/Tools/Demo-Info.zip)** file.
-2. Go to your game folder.
-3. Go to the `main` folder, and extract here the `Demo-Info.zip`.
-4. Go to the `Demo Info` folder, and extract the file `MSCOMCTL.OCX` (which is inside the `MSCOMCTL.zip` file) in `C:\Windows\SysWOW64`.
-5. Open a `cmd.exe` as administrator and write this:
-```batch
-CD /D "C:\Windows\SysWOW64"
-regsvr32.exe MSCOMCTL.OCX
-:: You're supposed to get a window that says "DllRegisterServer in mscomctl.ocx succeeded" :P 
-```
-6. Start the game, go to **Options** and in **Video** put **Display Mode** in **Windowed (No Border)**.
-7. Go to **Vault** and then **Theater**.
-8. Run `mw3demoinfo.exe`, and click on **Set demo's folder** (obviously, select the `demo` folder).
-9. You will see that you get the name of the demo (`x00ba_5c1e97f8.demo` for example) in the same order as the game.
-10. Use your head a little to find the right file, and give it to the one who's asking.
+  - Once you have that, every time you play the game, the demo gets recorded (if you quit with <kbd>Alt</kbd> + <kbd>F4</kbd> or things like that, the demo probably won't be saved). The demo files will be stored in your game folder, under ``main/demo``.
 
 ## How can I create textures / skins / camouflages?
 - You can't create them, but you can modify the ones that already exist.
