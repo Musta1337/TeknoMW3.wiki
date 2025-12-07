@@ -157,7 +157,7 @@ quit
 ```
 
 
-## Commands via In-Game Console
+## RCON Commands
 The following commands can also be used via the In-Game Console to manage your server while you are playing on it. The use of commands via In-Game Console requires Rcon to be enabled on your server ('-enable_rcon' parameter) and an Rcon password to be set ('rcon_password' in the server.cfg).<br>
 The In-Game Console can be opened using the tilde key (~) or grave key (`) on your keyboard.
 
