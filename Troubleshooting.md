@@ -3,9 +3,6 @@
 ## When I start the game, I get an error saying that some .DLL file is missing on my computer / Couldn't load localization.txt / Couldn't load image xxx
 - You must repair your game with Steam (read [this](../wiki/How-to-verify-my-game-files-with-Steam) if you don't know how to do it).
 
-## When I start the game, I get an error message "The application could not start correctly" and/or the Launcher is freezed showing this message "Patching Con_Maxfps"
-- You must repair your game with Steam (read [this](../wiki/How-to-verify-my-game-files-with-Steam) if you don't know how to do it).
-
 ## The game starts, but all I get is a black screen.
 - Assuming you followed the [installation instructions](../wiki/Client) correctly and your game files are not broken: Try updating your video card drivers.
 
@@ -40,7 +37,7 @@
 - This's due to an incorrect version of the file mentioned in the error message; it's in your `main` folder. Repair your game files with [Steam](../wiki/How-to-verify-my-game-files-with-Steam) and reinstall [TeknoMW3](../wiki/Client). Make sure that the [Update 1.4.382](../wiki/Update-1.4.382) you're using doesn't contain that file.
 
 ## I can't play Singleplayer (SP) / Special Operations (SO)
-  - You can use [TeknoMW3 2.92](../wiki/TeknoMW3-2.92) (it works, but it's not supported anymore).
+  - You can use [TeknoMW3 2.92](../wiki/TeknoMW3-2.92)
 
 ## I get an error saying "Your data is corrupt or not downloaded correctly"
 - This is due to corrupted files that store your statistics and other data from your profile. Unfortunately you will have to delete them and start from scratch.
@@ -79,12 +76,10 @@ seta m_yaw "0.022"
     - If it's still crashing, then a Script may be the cause (so you'll have to check one by one).
 
 ## My Server does not show in the Server List
+- Make sure to follow the Server setup guide and read the [Port Forwarding](../wiki/Server#port-forwarding) section.
 - Your server is most likely behind a NAT. This means that the packets sent to your IP are delivered to your home router and then discarded because nothing is listening on the port the packet is directed to. To fix this, you will need to [forward your router's ports](https://www.pcworld.com/article/244314/how_to_forward_ports_on_your_router.html).
 - Another cause could be an improperly configured firewall; you can try disabling Windows Firewall to see if this is the reason. Please remember that permanently disabling it is a bad idea; you should add an appropriate exception for `iw5mp_server.exe` in the Firewall.
 - Lastly, make sure that you're using the most recent version of TeknoMW3. Please note that if no servers at all can be seen in the browser, it's most likely a problem with the TeknoMW3's Master Server, not your dedicated server or network configuration.
-
-## My server is crashed when I kick a player
-- It's a bug, you must add the following command to your **server.cfg**: `seta sv_clanWebsite ""`
 
 ## When I start my server, it says "Discovering external IP address..." and then the address 127.0.0.1 is displayed.
 - Make sure you use the latest version of TeknoMW3.
