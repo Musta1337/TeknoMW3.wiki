@@ -21,7 +21,7 @@
     - This is only made possible by poorly engineered code.
 - **Should I be worried about RCE exploits on TeknoMW3?**
   - In short, the answer is **no**.
-    - To this date, all known RCE exploits in CoD: MW 3 have been patched in TeknoMW3.
+    - To this date, all known RCE exploits in CoD: MW3 have been patched in TeknoMW3.
 - **What if a new RCE exploit is discovered?**
   - If a new exploit is discovered, the development team will take action as soon as possible.
     - If you are ever at risk, the TeknoMW3 staff will advise the community on the appropriate action to take until a patch is published.
