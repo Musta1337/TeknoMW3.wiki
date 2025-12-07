@@ -15,7 +15,7 @@
   - [Port Forwarding](../wiki/Server#port-forwarding)
   - [Launch Parameters](../wiki/Server#launch-parameters)
   - [Basic Commands](../wiki/Server#basic-commands)
-  - [RCON Commands](../wiki/Server#commands-via-in-game-console)
+  - [RCON Commands](../wiki/Server#rcon-commands)
   - [Colors](../wiki/Server#colors)
 - [Frequently Asked Questions](../wiki/Frequently-Asked-Questions)
 - [Troubleshooting](../wiki/Troubleshooting)
