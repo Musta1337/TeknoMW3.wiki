@@ -191,5 +191,5 @@ On‌lineMode=true
 # ClanEmblem = The Emblem that you want to have in the game (0-350).
 # HPAllowed = Enable or Disable the Optional Patches.
 # On‌lineMode = "false" your server will not appear on the Master Server - "true" your server will appear on the Master Server.
-# ExternalIP = If modifying the two previous commands doesn't resolve that your server isn't taking its External IP properly, you can define it here.
+# ExternalIP = If the Server fails to discover your public IP address automatically, you can define it here.
 ```
