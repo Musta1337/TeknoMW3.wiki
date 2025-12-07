@@ -178,11 +178,8 @@ ClanTile=
 ClanEmblem=
 HPAllowed=true
 [Network]
-NetworkInterface=255
-NetworkInterfaceList=[0 = 192.168.1.100; 1 = 5.245.99.104; 255 (default) = ANY IP]
 On‌lineMode=true
 #ExternalIP=203.279.200.211
-#MasterServer=mw3master.teknogods.com:27017
 
 
 # The NUMBER SIGN / HASHTAG / "#" indicates that this line is a comment and will not be read (therefore, if you don't remove this symbol at the start of "ExternalIP", it will not take the IP you put).
@@ -193,9 +190,6 @@ On‌lineMode=true
 # ClanTile = The Title you want to have in the game (0-511).
 # ClanEmblem = The Emblem that you want to have in the game (0-350).
 # HPAllowed = Enable or Disable the Optional Patches.
-# NetworkInterface = Use the Internal IPv4 defined in "NetworkInterfaceList". Default is 255 (listen on any interface). Keep this to 255, unless you have a good reason to change it.
-# NetworkInterfaceList = All the Internal IPv4 that has detected in your PC (in MY case: "0" corresponds to Ethernet - "1" corresponds to Hamachi - "255" will take any IP, most likely the one with the lowest Metric).
 # On‌lineMode = "false" your server will not appear on the Master Server - "true" your server will appear on the Master Server.
 # ExternalIP = If modifying the two previous commands doesn't resolve that your server isn't taking its External IP properly, you can define it here.
-# MasterServer = Master Server IP:Port (don't touch, don't uncomment, NOTHING) . _  .
 ```
