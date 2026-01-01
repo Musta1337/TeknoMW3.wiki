@@ -34,7 +34,7 @@
   - `DSR` (.dsr): "Dedicated Server Recipe", game mode and match related settings
 
 - Inside the `CFG` (e.g. Server.cfg), the variable `sv_maprotation` specifies which `DSPL` will be loaded by the server. For example, `seta sv_maprotation "Default"` will load the map rotation specified in the `Default.dspl` file.
-- The `DSPL` (e.g. Default.dspl) specifies which map and `DSR` (game mode) will be loaded. For example, `"mp_dome, TDM-Core, 1"` will load the map "Dome" with game mode settings specified in the `TDM-Core.dsr` file.
+- The `DSPL` (e.g. Default.dspl) specifies which map and `DSR` (game mode) will be loaded. For example, `"mp_dome, TDM-SC, 1"` will load the map "Dome" with game mode settings specified in the `TDM-SC.dsr` file.
 
 - You can edit the .cfg, .dspl and .dsr files with a text editor to change server and game mode related settings. The comments in these files will help you to better understand the options.
 - You can also create your own `DSR` inside the game and save it to disk: [Create a DSR in the game](https://gfycat.com/obviousraredrake)
