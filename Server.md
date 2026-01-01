@@ -93,6 +93,7 @@ map_rotate
 map
 
 // Load a DSR (.dsr file) to change the game mode manually
+// Note: A DSR (Dedicated Server Recipe) contains game mode settings
 // Format: dsr <dsr>
 // Format: dsr <map> <dsr>
 // Example to load a DSR with the current map: dsr TDM_default
