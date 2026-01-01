@@ -92,6 +92,13 @@ map_rotate
 // Example to Dome: map mp_dome
 map
 
+// Load a DSR (.dsr file) to change the game mode manually
+// Format: dsr <dsr>
+// Format: dsr <map> <dsr>
+// Example to load a DSR with the current map: dsr TDM_default
+// Example to load a DSR with a specific map: dsr mp_dome TDM_default
+dsr
+
 // Restart the current map
 map_restart
 
