@@ -97,7 +97,7 @@ sudo reboot
 - Connect to your Server using Remote Desktop Connection, as explained above.
 - Open the Terminal inside your TeknoMW3 folder or use the ``cd`` command to navigate to that directory.
 - Inside your TeknoMW3 folder, run the command ``./Start-Dedicated-Server.sh`` to start the TeknoMW3 Server.
-  - If it says ``permission denied``, give the script execute permissions with the command  ``chmod +x Start-Dedicated-Server.sh`` and start the Server again.
+  - If it says ``permission denied``, enter the command ``chmod +x Start-Dedicated-Server.sh`` to give the script execute permissions and re-start the Server.
 - The TeknoMW3 Server should start using Wine.
   - When Wine is started for the first time, initialization takes a few seconds. If Wine prompts you to install Wine-Mono, install it.
 - The TeknoMW3 Server Console should appear after a few seconds and the Server should be running.
