@@ -11,7 +11,7 @@ TeknoMW3 offers:
 - [How to install TeknoMW3 Client (Windows)](../wiki/Client#note)
 
 - [How to install TeknoMW3 Server (Windows)](../wiki/Server#note)
-- [How to install TeknoMW3 Server (Ubuntu Linux)](../wiki/Server-Ubuntu#requirements)
+- [How to install TeknoMW3 Server (Ubuntu Linux)](../wiki/Server-Ubuntu#note)
 
 ## Ask for help
 - You can ask for help in the [TeknoMW3 Discord](../blob/master/README.md#teknomw3-links).
