@@ -12,7 +12,7 @@
   - This guide assumes you are using [Ubuntu Server](https://ubuntu.com/server) (e.g. Ubuntu Server on a VPS).
   - If you use [Ubuntu Desktop](https://ubuntu.com/desktop) on a local PC, you can skip some steps (it's not necessary to install a desktop environment and Xrdp and use Remote Desktop Connection).
 - Basic knowledge of Linux.
-- An SSH client to run commands on your Server (like [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)) and, optionally, an SFTP client to copy the TeknoMW3 Server files to your Server (like [WinSCP](https://winscp.net)).
+- An SSH client (like [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)) and, optionally, an SFTP client to copy the TeknoMW3 Server files to your Server (like [WinSCP](https://winscp.net)).
 - 2 GB RAM (or higher) is recommended.
 - ~25 GB (or more) of free storage space for Ubuntu Server + TeknoMW3 files (the "main" folder of TeknoMW3 can be removed to save storage space, but you should still expect the TeknoMW3 files alone to to take up to 10 GB).
 
