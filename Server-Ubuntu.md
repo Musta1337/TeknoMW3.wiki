@@ -1,4 +1,5 @@
 # Note
+>- ⚠️
 >- Support for TeknoMW3 on Linux is limited.
 >- While it's possible to run TeknoMW3 on Linux, we recommend running it on Windows if possible.
 >- To run it on Linux, a compatibility layer (e.g. Wine) is required.
