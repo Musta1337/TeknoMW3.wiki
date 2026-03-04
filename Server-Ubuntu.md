@@ -99,7 +99,7 @@ sudo reboot
 
 
 # Starting the TeknoMW3 Server using Wine
-- At this point, it's required that a **Desktop Environment is installed** and **Xrdp is running**, as explained above, because the TeknoMW3 Server needs a desktop environment to run.
+- At this point, it's required that a **Desktop Environment and Xrdp are installed**.
 - Connect to your Server using Remote Desktop Connection, as explained above.
 - Open the Terminal inside your TeknoMW3 folder or use the ``cd`` command to navigate to that directory.
 - Inside your TeknoMW3 folder, run the command ``./Start-Dedicated-Server.sh`` to start the TeknoMW3 Server.
