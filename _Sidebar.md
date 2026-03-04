@@ -18,6 +18,7 @@
   - [RCON Commands](../wiki/Server#rcon-commands)
   - [Colors](../wiki/Server#colors)
 - [Server (Linux Ubuntu)](../wiki/Server-Ubuntu)
+  - [Note](../wiki/Server-Ubuntu#note)
   - [Requirements](../wiki/Server-Ubuntu#requirements)
   - [Basic Setup and installing a Desktop Environment](../wiki/Server-Ubuntu#basic-setup-and-installing-a-desktop-environment)
   - [Installing Wine](../wiki/Server-Ubuntu#installing-wine)
