@@ -37,7 +37,7 @@
 - This's due to an incorrect version of the file mentioned in the error message; it's in your `main` folder. Repair your game files with [Steam](../wiki/How-to-verify-my-game-files-with-Steam) and reinstall [TeknoMW3](../wiki/Client). Make sure that the [Update 1.4.382](../wiki/Update-1.4.382) you're using doesn't contain that file.
 
 ## I can't play Singleplayer (SP) / Special Operations (SO)
-  - You can use [TeknoMW3 2.92](../wiki/TeknoMW3-2.92)
+  - You can use [TeknoMW3 Spec Ops Co‐Op](../wiki/TeknoMW3-Spec-Ops-Co‐Op)
 
 ## I get an error saying "Your data is corrupt or not downloaded correctly"
 - This is due to corrupted files that store your statistics and other data from your profile. Unfortunately you will have to delete them and start from scratch.
