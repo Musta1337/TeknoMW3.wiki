@@ -24,7 +24,7 @@
   - [Installing Wine](../wiki/Server-Ubuntu#installing-wine)
   - [Connecting to Xrdp from Windows](../wiki/Server-Ubuntu#connecting-to-xrdp-from-windows-using-remote-desktop-connection)
   - [Starting the TeknoMW3 Server using Wine](../wiki/Server-Ubuntu#starting-the-teknomw3-server-using-wine)
-- [TeknoMW3 - Play Singleplayer, Special Ops & Coop](../wiki/TeknoMW3-Spec-Ops-Co‐Op)
+- [TeknoMW3 - Play Singleplayer, Special Ops & Co-Op](../wiki/TeknoMW3-Spec-Ops-Co‐Op)
 - [Frequently Asked Questions](../wiki/Frequently-Asked-Questions)
 - [Troubleshooting](../wiki/Troubleshooting)
   - [Client-Side](../wiki/Troubleshooting#client-side)
