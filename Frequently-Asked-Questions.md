@@ -30,7 +30,7 @@
 - Read this: [How to verify my game files with Steam?](../wiki/How-to-verify-my-game-files-with-Steam)
 
 ## Does TeknoMW3 support Special Operations, Chaos Mode, etc?
-- You can use [TeknoMW3 2.92](../wiki/TeknoMW3-2.92)
+- You can use [TeknoMW3 Spec Ops Co‐Op](../wiki/TeknoMW3-Spec-Ops-Co‐Op)
 
 # How do I setup a Server on TeknoMW3?
 - [How to install TeknoMW3 Server (Windows)](../wiki/Server)
