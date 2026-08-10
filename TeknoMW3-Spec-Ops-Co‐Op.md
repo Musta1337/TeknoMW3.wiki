@@ -20,7 +20,7 @@
   - DLC's aren't required, unless you want to play something from a DLC.
 - The `iw5sp.exe` file from **Update 1.9.461**. We do **not** provide this file, so it's up to you to have it.
 - Allow `iw5sp.exe` through the Windows Firewall (and any other Firewall).
-- If you want to play with another person who is not connected to the same network/router as you (not in LAN), then the Host must forward the port `27020` (alternatively, use software like Hamachi/Radmin to simulate a LAN).
+- If you want to play with another person who is not connected to the same network/router as you (not in LAN), then the Host must forward the port `27020` for the UDP protocol (alternatively, use software like Hamachi/Radmin to simulate a LAN).
 
 
 ## Installation
