@@ -18,17 +18,17 @@
 ## Requirements
 - An installation of **[Call of Duty: Modern Warfare 3](Base-Game)**.
   - DLC's aren't required, unless you want to play something from a DLC.
-- The `iw5sp.exe` file from **version 1.9.461**. We do **not** provide this file, so it's up to you to have it.
+- The `iw5sp.exe` file from `version 1.9.461`. We do **not** provide this file, so it's up to you to have it.
 - Allow `iw5sp.exe` through the Windows Firewall (and any other Firewall).
 - If you want to play with another person who is not connected to the same network/router as you (not in LAN), then the Host must forward the port `27020` for the UDP protocol (alternatively, use software like Hamachi/Radmin to simulate a LAN).
 
 
 ## Installation
 1. Download and install the **[Base Game](Base-Game)**.
-2. Put the file `iw5sp.exe` from **version 1.9.461** into your MW3 game folder (e.g., `C:\Call of Duty Modern Warfare 3`), if you don't already have it there.
+2. Put the file `iw5sp.exe` from `version 1.9.461` into your MW3 game folder (e.g., `C:\Call of Duty Modern Warfare 3`), if you don't already have it there.
     - It's recommended to create a backup of the original file that you are going to replace.
 3. Download the **[TeknoMW3 Launcher](https://github.com/Musta1337/TeknoMW3/raw/master/TeknoMW3/TeknoMW3_Client_Launcher.exe)** and put it into your game folder.
-4. Run **TeknoMW3_Client_Launcher.exe** and start the game.
+4. Run `TeknoMW3_Client_Launcher.exe` and start the game.
 
 ## How to play Co-Op
 ### As Host
