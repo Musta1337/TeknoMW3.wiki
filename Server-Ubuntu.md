@@ -1,9 +1,9 @@
-# Note
+## Note
 >- Support for TeknoMW3 on Linux is limited.
 >- While it's possible to run TeknoMW3 on Linux, we recommend running it on Windows if possible.
 >- To run it on Linux, a compatibility layer (e.g. Wine) is required.
 
-# Requirements
+## Requirements
 - Follow [How to install TeknoMW3 Server (Windows)](../wiki/Server#requirements).
   - It's easier to install TeknoMW3 on a Desktop (Windows) PC and copy the files to your Server later.
   - This guide focuses on getting a TeknoMW3 Server running, not on installing the TeknoMW3 files.
@@ -16,7 +16,7 @@
 - ~25 GB (or more) of free storage space for Ubuntu Server + TeknoMW3 files (the "main" folder of TeknoMW3 can be removed to save storage space, but you should still expect the TeknoMW3 files alone to to take up to 10 GB).
 
 
-# Basic Setup and installing a Desktop Environment
+## Basic Setup and installing a Desktop Environment
 - A **Desktop Environment is required** for the TeknoMW3 Server to run.
   - On Ubuntu Server, it has to be installed manually.
 
@@ -60,7 +60,7 @@ sudo reboot
 ```
 
 
-# Installing Wine 
+## Installing Wine 
 - The following instructions apply to Ubuntu 24.04 LTS.
   - If you have a different Ubuntu version, follow the corresponding instructions on the [Wine Website](https://gitlab.winehq.org/wine/wine/-/wikis/Debian-Ubuntu).
 
@@ -88,7 +88,7 @@ sudo reboot
 ```
 
 
-# Connecting to Xrdp from Windows using Remote Desktop Connection
+## Connecting to Xrdp from Windows using Remote Desktop Connection
 >Note: By default, Xrdp allows only one remote desktop session per user.
 
 - Start **Remote Desktop Connection** (mstsc) on your Windows PC
@@ -97,7 +97,7 @@ sudo reboot
 - You should now be connected to the desktop of your Ubuntu Server
 
 
-# Starting the TeknoMW3 Server using Wine
+## Starting the TeknoMW3 Server using Wine
 - At this point, it's required that a **Desktop Environment and Xrdp are installed**.
 - Connect to your Server using Remote Desktop Connection, as explained above.
 - Open the Terminal inside your TeknoMW3 folder or use the ``cd`` command to navigate to that directory.
