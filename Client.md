@@ -2,19 +2,17 @@
 - **TeknoMW3 does not support piracy**, this means:
   - We do not provide any game files.
   - We only support original game files from Steam. We will not help you, if you downloaded the game from any other sources than Steam.
-  - Call of Duty: Modern Warfare 3 - Dedicated Server is [free on Steam](../wiki/Base-Game---DLC) and can be used to get the base game files.
+  - Call of Duty: Modern Warfare 3 - Dedicated Server is [free on Steam](Base-Game) and can be used to get the base game files.
   - We recommend to buy the game from Steam. If you enjoy the game, support it's developers.
 
 
 ## How to install TeknoMW3
-1. Download and install the **[Base Game](../wiki/Base-Game---DLC)** (download the game in English to avoid any problems).
-    - You may need to manually install the `vcredist_x86.exe` and `DXSETUP.exe` from the `Redist` folder.
-2. Go to your game installation folder (`...\steamapps\common\Call of Duty Modern Warfare 3`).
-3. Copy the entire game folder to a different location (for example: `C:\Games\TeknoMW3`).
-4. Download the **[TeknoMW3 Client Launcher](https://github.com/Musta1337/TeknoMW3/raw/master/TeknoMW3/TeknoMW3_Client_Launcher.exe)** and put it into your newly created game folder (for example: `C:\Games\TeknoMW3`).
-5. Run `TeknoMW3_Client_Launcher.exe`, wait until it finishes downloading necessary files, then configure your in-game settings (name, fov, fps etc.).
-6. Click **Play** and enjoy the game!
-7. Feel free to join the **[TeknoMW3 Discord](https://discord.com/invite/7Wxn85M)** for support and news (ask for help there, if you have any problems).
+1. Download and install the **[Base Game](Base-Game)**.
+2. Download the **[TeknoMW3 Client Launcher](https://github.com/Musta1337/TeknoMW3/raw/master/TeknoMW3/TeknoMW3_Client_Launcher.exe)** and put it into your MW3 game folder (e.g., `C:\Call of Duty Modern Warfare 3`).
+3. Run `TeknoMW3_Client_Launcher.exe` and wait until it finishes downloading necessary files.
+4. Configure your in-game settings (player name, FOV, FPS etc.).
+5. Click **Play** and enjoy the game!
+6. Feel free to join the **[TeknoMW3 Discord](https://discord.com/invite/7Wxn85M)** for support and news (ask for help there, if you have any problems).
 
 
 ## Colors
