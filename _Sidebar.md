@@ -28,5 +28,3 @@
 - [Frequently Asked Questions](../wiki/Frequently-Asked-Questions)
 - [[B3] Big Brother Bot](../wiki/Big-Brother-Bot-Setup)
 - [Downloading the Base Game](Base-Game)
-- [TeknoMW3 Links](../blob/master/README.md#teknomw3-links)
-- [Important CoD: MW 3 Links](../blob/master/README.md#important-cod-mw-3-links)
