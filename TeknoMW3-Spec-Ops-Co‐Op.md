@@ -16,7 +16,7 @@
 - If you want to play **Multiplayer**, install [TeknoMW3 Multiplayer](../wiki/Client#how-to-install-teknomw3).
 
 ## Requirements
-- An installation of **[Call of Duty: Modern Warfare 3](../wiki/Base-Game---DLC)**.
+- An installation of **[Call of Duty: Modern Warfare 3](Base-Game)**.
   - DLC's aren't required, unless you want to play something from a DLC.
 - The `iw5sp.exe` file from **Update 1.9.461**. We do **not** provide this file, so it's up to you to have it.
 - Allow `iw5sp.exe` through the Windows Firewall (and any other Firewall).
@@ -24,7 +24,7 @@
 
 
 ## Installation
-1. Download and install the **[Base Game](../wiki/Base-Game---DLC)**.
+1. Download and install the **[Base Game](Base-Game)**.
     - You may need to manually install the **[Visual C++ 2008 Redistributable](https://download.microsoft.com/download/5/D/8/5D8C65CB-C849-4025-8E95-C3966CAFD8AE/vcredist_x86.exe)** (`vcredist_x86.exe`) and **[DirectX](https://www.microsoft.com/en-US/download/details.aspx?id=35)** (`DXSETUP.exe`) from the `Redist` folder.
 2. Go to where you have the base game installed (`...\steamapps\common\Call of Duty Modern Warfare 3`) and copy the entire game folder to a different location.
     - For example: `C:\Games\TeknoMW3-SP`. This is where you will install everything (step 3 onwards).
