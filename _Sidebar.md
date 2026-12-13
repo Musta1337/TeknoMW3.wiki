@@ -31,6 +31,6 @@
   - [Server-Side](../wiki/Troubleshooting#server-side)
   - [Client and Server Side](../wiki/Troubleshooting#client-and-server-side)
 - [[B3] Big Brother Bot](../wiki/Big-Brother-Bot-Setup)
-- [Downloading the Base Game / DLCs / Update 1.4.382 / Update 1.9.446](../wiki/Base-Game---DLC)
+- [Downloading the Base Game](Base-Game)
 - [TeknoMW3 Links](../blob/master/README.md#teknomw3-links)
 - [Important CoD: MW 3 Links](../blob/master/README.md#important-cod-mw-3-links)
