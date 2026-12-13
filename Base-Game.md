@@ -6,13 +6,6 @@
 - **Steam must be installed.**
 - You must be **logged in** to your Steam account.
 
-## Summary
-This guide covers:
-1. **Opening the Steam Console**
-2. **Downloading MW3 using the Steam Console**
-3. **Merging the MW3 game files** to create a functional MW3 installation
-4. **Installing TeknoMW3**
-
 ## 1. Opening the Steam Console
 - Press ``Win + R`` on your keyboard to open the **Run dialog**, then enter ``steam://open/console`` to open the **Steam Console**.
 - Alternatively, enter ``steam://open/console`` into your web browser's address bar.
