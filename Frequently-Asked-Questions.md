@@ -2,11 +2,8 @@
 - You can use the [TeknoMW3 Client Launcher](https://github.com/Musta1337/TeknoMW3/raw/master/TeknoMW3/TeknoMW3_Client_Launcher.exe) to always get the latest version.
   - It will download all the TeknoMW3 files (client and server).
 
-## Where can I download the Base Game, DLCs, Update 1.4.382 and Update 1.9.446?
-- For the **Base Game**, read this: [Downloading the Base Game](../wiki/Base-Game---DLC#downloading-the-base-game).
-- For the **DLCs**, read this: [Downloading the DLCs](../wiki/Base-Game---DLC#downloading-the-dlcs).
-- For the **Update 1.4.382**, read this: [Downloading the Update 1.4.382](../wiki/Update-1.4.382).
-- For the **Update 1.9.446**: the same as 1.4.382, but searching for 1.9.446.
+## Where can I download the Base Game?
+- For the **Base Game**, read this: [Downloading the Base Game](Base-Game).
 
 ## Can I have the Steam game and TeknoMW3 in the same folder?
 - No, use separate folders for Steam MW3 and TeknoMW3.
@@ -26,15 +23,12 @@
   - If a new exploit is discovered, the development team will take action as soon as possible.
     - If you are ever at risk, the TeknoMW3 staff will advise the community on the appropriate action to take until a patch is published.
 
-## How can I repair/verify my game files with Steam?
-- Read this: [How to verify my game files with Steam?](../wiki/How-to-verify-my-game-files-with-Steam)
-
 ## Does TeknoMW3 support Special Operations, Chaos Mode, etc?
-- You can use [TeknoMW3 Spec Ops Co‐Op](../wiki/TeknoMW3-Spec-Ops-Co‐Op)
+- You can use [TeknoMW3 Spec Ops Co‐Op](TeknoMW3-Spec-Ops-Co‐Op)
 
 # How do I setup a Server on TeknoMW3?
-- [How to install TeknoMW3 Server (Windows)](../wiki/Server)
-- [How to install TeknoMW3 Server (Ubuntu)](../wiki/Server-Ubuntu)
+- [How to install TeknoMW3 Server (Windows)](Server)
+- [How to install TeknoMW3 Server (Ubuntu)](Server-Ubuntu)
 
 ## I have been banned from the X server. What is your website?
 - The users of the TeknoMW3 Discord and Forum, especially Staff and Admins, are not affiliated with or responsible for any servers in the game.
@@ -152,7 +146,6 @@ Clantag=
 Title=
 ClanTile=
 ClanEmblem=
-HPAllowed=true
 [Network]
 On‌lineMode=true
 #ExternalIP=203.279.200.211
@@ -165,7 +158,6 @@ On‌lineMode=true
 # Title = The text that you want to have in your Title in the game (25 characters maximum).
 # ClanTile = The Title you want to have in the game (0-511).
 # ClanEmblem = The Emblem that you want to have in the game (0-350).
-# HPAllowed = Enable or Disable the Optional Patches.
 # On‌lineMode = "false" your server will not appear on the Master Server - "true" your server will appear on the Master Server.
 # ExternalIP = If your Server does not discover your public IP address automatically, you can define it here.
 ```
