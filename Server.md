@@ -14,14 +14,12 @@
 
 
 ## Installation
-1. Download and install **[Call of Duty: Modern Warfare 3 - Dedicated Server](Base-Game)** from Steam (download the files in English to avoid any issues).
-2. Go to your Steam games installation directory (`...\steamapps\common\Call of Duty Modern Warfare 3`).
-3. Copy the entire game folder to a different location (for example: `C:\Games\TeknoMW3-Server`).
-4. Download the **[TeknoMW3 Client Launcher](https://github.com/Musta1337/TeknoMW3/raw/master/TeknoMW3/TeknoMW3_Client_Launcher.exe)** and put it into your newly created game server folder (for example: `C:\Games\TeknoMW3-Server`).
-5. Run `TeknoMW3_Client_Launcher.exe` and wait until it finishes downloading necessary TeknoMW3 files.
-6. Go to the `patches` folder and run `patch.exe`.
-7. Download and extract **[TeknoMW3-Dedicated-Server-CFG.zip](https://github.com/Musta1337/TeknoMW3/raw/master/Server/TeknoMW3-Dedicated-Server-CFG.zip)** into your game server directory.
-8. Run `Start-Dedicated-Server.bat` to start your server.
+1. Download and install **[Call of Duty: Modern Warfare 3 - Dedicated Server](Base-Game)**.
+2. Download the **[TeknoMW3 Client Launcher](https://github.com/Musta1337/TeknoMW3/raw/master/TeknoMW3/TeknoMW3_Client_Launcher.exe)** and put it into your MW3 game server folder (e.g., `C:\Call of Duty Modern Warfare 3`).
+3. Run `TeknoMW3_Client_Launcher.exe` and wait until it finishes downloading necessary TeknoMW3 files.
+4. Go to the `patches` folder and run `patch.exe`.
+5. Download and extract **[TeknoMW3-Dedicated-Server-CFG.zip](https://github.com/Musta1337/TeknoMW3/raw/master/Server/TeknoMW3-Dedicated-Server-CFG.zip)** into your game server directory.
+6. Run `Start-Dedicated-Server.bat` to start your server.
 
 
 ## Configuration
